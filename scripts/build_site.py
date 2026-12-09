@@ -9,10 +9,10 @@ from common import CONFIG, QUEUE_DIR, SITE_DIR, site_base, utm_link
 
 APP = CONFIG["app"]
 
-
 def page(title, body, desc=""):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="g_7s25ayruhmJFjbXW13iRd1IQDwiZImPnu5fDTJ_NQ" />
 <title>{html.escape(title)}</title><meta name="description" content="{html.escape(desc or APP['tagline'])}">
 <style>body{{font-family:system-ui,sans-serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.6;color:#1a1a1a}}
 a.btn{{display:inline-block;background:#2e7d32;color:#fff;padding:.7rem 1.2rem;border-radius:8px;text-decoration:none}}
@@ -21,7 +21,6 @@ nav a{{margin-right:1rem}}</style></head><body>
 {body}
 <footer><hr><p><a href="{html.escape(APP['privacy_url'])}">Privacy policy</a> - Contact: {html.escape(APP['support_email'])}</p></footer>
 </body></html>"""
-
 
 def md_to_html(md):
     out = []
@@ -37,7 +36,6 @@ def md_to_html(md):
             t = re.sub(r"\[(.+?)\]\((.+?)\)", lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', t)
             out.append(f"<p>{t}</p>")
     return "\n".join(out)
-
 
 def main():
     SITE_DIR.mkdir(exist_ok=True)
@@ -81,7 +79,6 @@ def main():
         + "".join(f"<url><loc>{base}/{u}</loc></url>" for u in urls) + "</urlset>", encoding="utf-8")
     (SITE_DIR / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {base}/sitemap.xml\n", encoding="utf-8")
     print(f"site built: {len(posts)} posts")
-
 
 if __name__ == "__main__":
     main()
