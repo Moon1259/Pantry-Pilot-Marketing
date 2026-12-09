@@ -1,0 +1,222 @@
+[
+  {
+    "id": "fridge-scan",
+    "title": "Scan your fridge in seconds",
+    "angle": "feature",
+    "tip": "Scan items as you unpack groceries so expiry dates are tracked from day one.",
+    "tags": [
+      "foodwaste",
+      "grocerylist",
+      "pantry"
+    ]
+  },
+  {
+    "id": "expiry-alerts",
+    "title": "Get a reminder before food goes bad",
+    "angle": "feature",
+    "tip": "Expiry alerts let you cook the oldest items first instead of finding them at the back of the fridge.",
+    "tags": [
+      "foodwaste",
+      "savemoney",
+      "kitchen"
+    ]
+  },
+  {
+    "id": "first-in-first-out",
+    "title": "First in, first out: the pantry rule that saves money",
+    "angle": "tip",
+    "tip": "Put newer items behind older ones and check what is expiring soonest before you shop.",
+    "tags": [
+      "pantry",
+      "organization",
+      "savemoney"
+    ]
+  },
+  {
+    "id": "shop-your-pantry",
+    "title": "Shop your pantry before you shop the store",
+    "angle": "tip",
+    "tip": "Check your inventory first, then write the grocery list. You will skip duplicates and impulse buys.",
+    "tags": [
+      "budget",
+      "grocerylist",
+      "mealprep"
+    ]
+  },
+  {
+    "id": "freezer-rescue",
+    "title": "Freezer rescue: what to freeze before it expires",
+    "angle": "tip",
+    "tip": "Bread, cooked rice, chopped herbs and many cooked meals freeze well. Freeze them a day or two before the date.",
+    "tags": [
+      "freezer",
+      "foodwaste",
+      "mealprep"
+    ]
+  },
+  {
+    "id": "meal-plan-leftovers",
+    "title": "Plan meals around what you already own",
+    "angle": "feature",
+    "tip": "Start the week by listing what needs using up, then pick meals around it.",
+    "tags": [
+      "mealplanning",
+      "budget",
+      "family"
+    ]
+  },
+  {
+    "id": "student-groceries",
+    "title": "Grocery budget tips for students and roommates",
+    "angle": "audience",
+    "tip": "Share one list with roommates so you stop buying the same milk twice.",
+    "tags": [
+      "student",
+      "roommates",
+      "budget"
+    ]
+  },
+  {
+    "id": "family-waste",
+    "title": "Why families throw away so much food",
+    "angle": "story",
+    "tip": "Most waste comes from forgotten items. Making inventory visible fixes most of it.",
+    "tags": [
+      "family",
+      "foodwaste",
+      "savemoney"
+    ]
+  },
+  {
+    "id": "sunday-reset",
+    "title": "A 10 minute Sunday pantry reset",
+    "angle": "tip",
+    "tip": "Scan what is left, move soon-to-expire items to the front, and plan two meals from them.",
+    "tags": [
+      "mealprep",
+      "routine",
+      "pantry"
+    ]
+  },
+  {
+    "id": "dev-story",
+    "title": "Why I built Pantry Pilot",
+    "angle": "story",
+    "tip": "I wanted one simple place for the grocery list, the pantry and the expiry dates.",
+    "tags": [
+      "indiedev",
+      "android",
+      "buildinpublic"
+    ]
+  },
+  {
+    "id": "whats-new-130",
+    "title": "Pantry Pilot 1.3.0: faster and more stable",
+    "angle": "update",
+    "tip": "Version 1.3.0 fixes loading and performance issues and improves grocery lists and pantry tracking.",
+    "tags": [
+      "update",
+      "android",
+      "grocerylist"
+    ]
+  },
+  {
+    "id": "new-year-budget",
+    "title": "New Year grocery budget reset",
+    "angle": "seasonal",
+    "tip": "Start January by using up what is already in the cupboard before buying more.",
+    "tags": [
+      "newyear",
+      "budget",
+      "pantry"
+    ]
+  },
+  {
+    "id": "holiday-leftovers",
+    "title": "Holiday leftovers: what to eat first",
+    "angle": "seasonal",
+    "tip": "Cooked leftovers go first, then dairy and fresh produce. Freeze the rest early.",
+    "tags": [
+      "holidays",
+      "leftovers",
+      "foodwaste"
+    ]
+  },
+  {
+    "id": "never-forget-milk",
+    "title": "Never forget milk and eggs again",
+    "angle": "feature",
+    "tip": "Build the list as you notice gaps and check items off as you shop.",
+    "tags": [
+      "grocerylist",
+      "shopping",
+      "family"
+    ]
+  },
+  {
+    "id": "budget-meal-prep",
+    "title": "Budget meal prep with what you already have",
+    "angle": "tip",
+    "tip": "Pick two proteins and two veg from your pantry list, then cook once for the week.",
+    "tags": [
+      "foodwaste",
+      "pantry",
+      "savemoney"
+    ]
+  },
+  {
+    "id": "expiry-vs-best-before",
+    "title": "Use by vs best before: what the dates mean",
+    "angle": "tip",
+    "tip": "Best before is about quality; use by is about safety. Check the label type before binning food.",
+    "tags": [
+      "foodwaste",
+      "pantry",
+      "savemoney"
+    ]
+  },
+  {
+    "id": "roommate-fridge",
+    "title": "Ending fridge fights with roommates",
+    "angle": "audience",
+    "tip": "Keep one shared inventory so everyone sees what is open and what is about to expire.",
+    "tags": [
+      "foodwaste",
+      "pantry",
+      "savemoney"
+    ]
+  },
+  {
+    "id": "lunchbox-ideas",
+    "title": "Lunchbox ideas from leftovers",
+    "angle": "tip",
+    "tip": "Combine cooked grains, a protein and chopped veg that need using up.",
+    "tags": [
+      "foodwaste",
+      "pantry",
+      "savemoney"
+    ]
+  },
+  {
+    "id": "smart-shopping-list",
+    "title": "Write a grocery list that sticks to the budget",
+    "angle": "tip",
+    "tip": "List by store section, check the pantry first, and leave room for two flexible items.",
+    "tags": [
+      "foodwaste",
+      "pantry",
+      "savemoney"
+    ]
+  },
+  {
+    "id": "quick-pantry-audit",
+    "title": "The 5 minute pantry audit",
+    "angle": "tip",
+    "tip": "Check cans, grains and spices for dates and duplicates once a month.",
+    "tags": [
+      "foodwaste",
+      "pantry",
+      "savemoney"
+    ]
+  }
+]
