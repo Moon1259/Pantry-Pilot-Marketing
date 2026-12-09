@@ -1,0 +1,58 @@
+app:
+  name: "Pantry Pilot: Grocery List"
+  short_name: "Pantry Pilot"
+  package: "com.pantrypilotgrocery.app"
+  play_url: "https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app"
+  developer: "Umair Labs"
+  support_email: "engr0125@gmail.com"
+  privacy_url: "https://pantrypilotusa.blogspot.com/p/privacy-policy-for-pantry-pilot_01224660680.html"
+  tagline: "Grocery list, pantry & expiry tracker. Stop wasting food and save money."
+  category: "Productivity"
+  features:
+    - "Scan items as you unpack groceries and track expiry dates"
+    - "Expiry alerts before food goes bad"
+    - "Smart grocery list you can check off while shopping"
+    - "Fridge, freezer and pantry inventory in one place"
+    - "See what to cook first"
+    - "Meal planner built around what you already have"
+  audiences:
+    - families
+    - students
+    - roommates
+    - meal preppers
+    - budget shoppers
+  # Claim used in the Play listing. Keep it attributed and soft in posts.
+  waste_claim: "The average family wastes about $1,500 a year on expired food (as stated in the app listing)."
+
+site:
+  # GitHub Pages landing site, built by scripts/build_site.py
+  base_url: ""   # e.g. https://YOURUSER.github.io/pantry-pilot-marketing  (set in repo variable SITE_BASE_URL)
+  title: "Pantry Pilot - stop wasting food"
+
+tracking:
+  default_campaign: "pp_launch_2026"
+  # Every outbound Play link gets utm_source / utm_medium / utm_campaign / utm_content
+  # Play Store shows these under Acquisition > UTM in Play Console.
+
+publishing:
+  mode: "full"            # full = auto-publish where an official API + your own account exists; manual queue for the rest
+  runs_per_day: 2                 # cron in .github/workflows/marketing.yml (09:00 and 19:00 Pakistan time)
+  max_auto_posts_per_run: 8       # up to 6 social/API channels + site per run
+  min_hours_between_posts_same_channel: 10   # default: allows 2 posts/day
+  channel_min_hours:              # slower channels, to avoid spam and rate limits
+    devto: 72
+    hashnode: 72
+    discord: 24
+  manual_tasks_per_run: 5         # rotating checklist of manual destinations per run
+  excluded_platforms: ["facebook", "x", "twitter", "linkedin"]   # never posted to
+  dry_run_default: true   # flip to false via workflow input or repo variable DRY_RUN=false
+
+ai:
+  budget: "free"
+  # Order of preference. First one that has credentials / works is used.
+  providers:
+    - github_models       # free tier via GITHUB_TOKEN (models: permission)
+    - templates           # always-available offline fallback, no AI
+  github_models:
+    endpoint: "https://models.github.ai/inference/chat/completions"
+    model: "openai/gpt-4.1-mini"
