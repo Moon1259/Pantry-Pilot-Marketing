@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://Moon1259.github.io/Pantry-Pilot-Marketing/sitemap.xml
