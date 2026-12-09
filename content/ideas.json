@@ -1,0 +1,222 @@
+[
+  {
+    "id": "fridge-scan",
+    "title": "Scan your fridge in seconds",
+    "angle": "feature",
+    "hook": "Your fridge is lying to you. You have more food than you think.",
+    "tip": "Scan items as you unpack groceries so expiry dates are tracked from day one.",
+    "cta": "Try it free on Pantry Pilot - link in bio.",
+    "image_prompt": "Open fridge full of fresh groceries, bright kitchen, organized shelves, cinematic photo",
+    "tags": ["foodwaste", "grocerylist", "pantry"],
+    "hashtags": ["#foodwaste", "#grocerylist", "#pantry", "#PantryPilot"]
+  },
+  {
+    "id": "expiry-alerts",
+    "title": "Get a reminder before food goes bad",
+    "angle": "feature",
+    "hook": "This milk was going to expire tomorrow. You just saved it.",
+    "tip": "Expiry alerts let you cook the oldest items first instead of finding them at the back of the fridge.",
+    "cta": "Get expiry alerts on Pantry Pilot - link in bio.",
+    "image_prompt": "Smartphone showing expiry alert notification next to fridge, kitchen, morning light",
+    "tags": ["foodwaste", "savemoney", "kitchen"],
+    "hashtags": ["#foodwaste", "#savemoney", "#kitchen", "#PantryPilot"]
+  },
+  {
+    "id": "first-in-first-out",
+    "title": "First in, first out: the pantry rule that saves money",
+    "angle": "tip",
+    "hook": "The #1 rule chefs use to never waste food.",
+    "tip": "Put newer items behind older ones and check what is expiring soonest before you shop.",
+    "cta": "Pantry Pilot sorts this for you automatically.",
+    "image_prompt": "Organized pantry shelves with oldest items in front, labels visible, warm light",
+    "tags": ["pantry", "organization", "savemoney"],
+    "hashtags": ["#pantry", "#organization", "#savemoney", "#PantryPilot"]
+  },
+  {
+    "id": "shop-your-pantry",
+    "title": "Shop your pantry before you shop the store",
+    "angle": "tip",
+    "hook": "Stop buying a 2nd bottle of what you already have.",
+    "tip": "Check your inventory first, then write the grocery list. You will skip duplicates and impulse buys.",
+    "cta": "Check your pantry first with Pantry Pilot.",
+    "image_prompt": "Person checking pantry inventory on phone before grocery shopping, kitchen",
+    "tags": ["budget", "grocerylist", "mealprep"],
+    "hashtags": ["#budget", "#grocerylist", "#mealprep", "#PantryPilot"]
+  },
+  {
+    "id": "freezer-rescue",
+    "title": "Freezer rescue: what to freeze before it expires",
+    "angle": "tip",
+    "hook": "Don't throw it. Freeze it. Today.",
+    "tip": "Bread, cooked rice, chopped herbs and many cooked meals freeze well. Freeze them a day or two before the date.",
+    "cta": "Save it with Pantry Pilot freezer tracking.",
+    "image_prompt": "Freezer with neatly labeled frozen containers, bread, rice, herbs, organized",
+    "tags": ["freezer", "foodwaste", "mealprep"],
+    "hashtags": ["#freezer", "#foodwaste", "#mealprep", "#PantryPilot"]
+  },
+  {
+    "id": "meal-plan-leftovers",
+    "title": "Plan meals around what you already own",
+    "angle": "feature",
+    "hook": "You don't need a new recipe. You need to look in your fridge.",
+    "tip": "Start the week by listing what needs using up, then pick meals around it.",
+    "cta": "Plan meals from your pantry in Pantry Pilot.",
+    "image_prompt": "Weekly meal plan on phone, ingredients from pantry on table, cozy kitchen",
+    "tags": ["mealplanning", "budget", "family"],
+    "hashtags": ["#mealplanning", "#budget", "#family", "#PantryPilot"]
+  },
+  {
+    "id": "student-groceries",
+    "title": "Grocery budget tips for students and roommates",
+    "angle": "audience",
+    "hook": "Roommates, stop buying the same milk 3 times.",
+    "tip": "Share one list with roommates so you stop buying the same milk twice.",
+    "cta": "Share one list with Pantry Pilot.",
+    "image_prompt": "Students sharing grocery list on phone in shared kitchen, hostel, casual",
+    "tags": ["student", "roommates", "budget"],
+    "hashtags": ["#student", "#roommates", "#budget", "#PantryPilot"]
+  },
+  {
+    "id": "family-waste",
+    "title": "Why families throw away so much food",
+    "angle": "story",
+    "hook": "It's not that you buy too much. It's that you forget what you bought.",
+    "tip": "Most waste comes from forgotten items. Making inventory visible fixes most of it.",
+    "cta": "Make your pantry visible with Pantry Pilot.",
+    "image_prompt": "Family kitchen, fridge door open, mom checking pantry inventory, warm home",
+    "tags": ["family", "foodwaste", "savemoney"],
+    "hashtags": ["#family", "#foodwaste", "#savemoney", "#PantryPilot"]
+  },
+  {
+    "id": "sunday-reset",
+    "title": "A 10 minute Sunday pantry reset",
+    "angle": "tip",
+    "hook": "10 minutes on Sunday = Zero waste all week.",
+    "tip": "Scan what is left, move soon-to-expire items to the front, and plan two meals from them.",
+    "cta": "Do your Sunday reset in Pantry Pilot.",
+    "image_prompt": "Sunday pantry reset, organized shelves, checklist on phone, bright kitchen",
+    "tags": ["mealprep", "routine", "pantry"],
+    "hashtags": ["#mealprep", "#routine", "#pantry", "#PantryPilot"]
+  },
+  {
+    "id": "dev-story",
+    "title": "Why I built Pantry Pilot",
+    "angle": "story",
+    "hook": "I built this app because I kept throwing away food.",
+    "tip": "I wanted one simple place for the grocery list, the pantry and the expiry dates.",
+    "cta": "This is why I built Pantry Pilot - try it free.",
+    "image_prompt": "Indie developer working on Android app, laptop with pantry app mockup, cozy desk",
+    "tags": ["indiedev", "android", "buildinpublic"],
+    "hashtags": ["#indiedev", "#android", "#buildinpublic", "#PantryPilot"]
+  },
+  {
+    "id": "whats-new-130",
+    "title": "Pantry Pilot 1.3.0: faster and more stable",
+    "angle": "update",
+    "hook": "Pantry Pilot 1.3.0 is live. Faster. Smoother. Better.",
+    "tip": "Version 1.3.0 fixes loading and performance issues and improves grocery lists and pantry tracking.",
+    "cta": "Update to 1.3.0 on Google Play now.",
+    "image_prompt": "Android phone showing Pantry Pilot 1.3.0 update screen, Play Store, modern",
+    "tags": ["update", "android", "grocerylist"],
+    "hashtags": ["#update", "#android", "#grocerylist", "#PantryPilot"]
+  },
+  {
+    "id": "new-year-budget",
+    "title": "New Year grocery budget reset",
+    "angle": "seasonal",
+    "hook": "New Year rule: Eat what's in the cupboard first.",
+    "tip": "Start January by using up what is already in the cupboard before buying more.",
+    "cta": "Start your January reset with Pantry Pilot.",
+    "image_prompt": "New Year kitchen, cupboard with pantry items, fresh start, bright",
+    "tags": ["newyear", "budget", "pantry"],
+    "hashtags": ["#newyear", "#budget", "#pantry", "#PantryPilot"]
+  },
+  {
+    "id": "holiday-leftovers",
+    "title": "Holiday leftovers: what to eat first",
+    "angle": "seasonal",
+    "hook": "Holiday leftovers have an order. Eat them wrong and you waste them.",
+    "tip": "Cooked leftovers go first, then dairy and fresh produce. Freeze the rest early.",
+    "cta": "Track leftovers in Pantry Pilot.",
+    "image_prompt": "Holiday dinner leftovers in containers, fridge, festive kitchen",
+    "tags": ["holidays", "leftovers", "foodwaste"],
+    "hashtags": ["#holidays", "#leftovers", "#foodwaste", "#PantryPilot"]
+  },
+  {
+    "id": "never-forget-milk",
+    "title": "Never forget milk and eggs again",
+    "angle": "feature",
+    "hook": "You went for milk. You came back with everything except milk.",
+    "tip": "Build the list as you notice gaps and check items off as you shop.",
+    "cta": "Never forget milk again - get Pantry Pilot.",
+    "image_prompt": "Grocery shopping checklist on phone, milk and eggs in cart, supermarket",
+    "tags": ["grocerylist", "shopping", "family"],
+    "hashtags": ["#grocerylist", "#shopping", "#family", "#PantryPilot"]
+  },
+  {
+    "id": "budget-meal-prep",
+    "title": "Budget meal prep with what you already have",
+    "angle": "tip",
+    "hook": "Meal prep doesn't need a shopping trip. It needs your pantry.",
+    "tip": "Pick two proteins and two veg from your pantry list, then cook once for the week.",
+    "cta": "Meal prep from your pantry with Pantry Pilot.",
+    "image_prompt": "Budget meal prep containers, pantry ingredients, kitchen counter",
+    "tags": ["foodwaste", "pantry", "savemoney"],
+    "hashtags": ["#foodwaste", "#pantry", "#savemoney", "#PantryPilot"]
+  },
+  {
+    "id": "expiry-vs-best-before",
+    "title": "Use by vs best before: what the dates mean",
+    "angle": "tip",
+    "hook": "Best Before does NOT mean throw it away.",
+    "tip": "Best before is about quality; use by is about safety. Check the label type before binning food.",
+    "cta": "Learn your dates with Pantry Pilot.",
+    "image_prompt": "Close up of food labels, use by and best before dates, pantry items",
+    "tags": ["foodwaste", "pantry", "savemoney"],
+    "hashtags": ["#foodwaste", "#pantry", "#savemoney", "#PantryPilot"]
+  },
+  {
+    "id": "roommate-fridge",
+    "title": "Ending fridge fights with roommates",
+    "angle": "audience",
+    "hook": "Whose yogurt is this? Now everyone knows.",
+    "tip": "Keep one shared inventory so everyone sees what is open and what is about to expire.",
+    "cta": "End fridge fights with Pantry Pilot.",
+    "image_prompt": "Shared fridge with labeled items for roommates, organized, hostel kitchen",
+    "tags": ["foodwaste", "pantry", "savemoney"],
+    "hashtags": ["#foodwaste", "#pantry", "#savemoney", "#PantryPilot"]
+  },
+  {
+    "id": "lunchbox-ideas",
+    "title": "Lunchbox ideas from leftovers",
+    "angle": "tip",
+    "hook": "Tomorrow's lunch is already in your fridge.",
+    "tip": "Combine cooked grains, a protein and chopped veg that need using up.",
+    "cta": "Build lunchboxes from leftovers in Pantry Pilot.",
+    "image_prompt": "Lunchbox made from leftovers, grains, protein, veg, bright lunch",
+    "tags": ["foodwaste", "pantry", "savemoney"],
+    "hashtags": ["#foodwaste", "#pantry", "#savemoney", "#PantryPilot"]
+  },
+  {
+    "id": "smart-shopping-list",
+    "title": "Write a grocery list that sticks to the budget",
+    "angle": "tip",
+    "hook": "Your grocery list is leaking money. Here's the fix.",
+    "tip": "List by store section, check the pantry first, and leave room for two flexible items.",
+    "cta": "Make a smart list in Pantry Pilot.",
+    "image_prompt": "Smart grocery list organized by store section on phone, supermarket aisle",
+    "tags": ["foodwaste", "pantry", "savemoney"],
+    "hashtags": ["#foodwaste", "#pantry", "#savemoney", "#PantryPilot"]
+  },
+  {
+    "id": "quick-pantry-audit",
+    "title": "The 5 minute pantry audit",
+    "angle": "tip",
+    "hook": "5 minutes. Once a month. Saves you hundreds.",
+    "tip": "Check cans, grains and spices for dates and duplicates once a month.",
+    "cta": "Do your 5-minute audit in Pantry Pilot.",
+    "image_prompt": "Pantry audit, checking cans and grains for expiry dates, organized pantry",
+    "tags": ["foodwaste", "pantry", "savemoney"],
+    "hashtags": ["#foodwaste", "#pantry", "#savemoney", "#PantryPilot"]
+  }
+]
