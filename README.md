@@ -26,21 +26,21 @@ jobs:
   run:
     runs-on: ubuntu-latest
     env:
-      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || vars.DRY_RUN || 'true' }}
-      SITE_BASE_URL: {{ vars.SITE_BASE_URL }}
-      INDEXNOW_KEY: {{ vars.INDEXNOW_KEY }}
-      GITHUB_TOKEN: {{ secrets.GITHUB_TOKEN }}
-      BLUESKY_HANDLE: {{ secrets.BLUESKY_HANDLE }}
-      BLUESKY_APP_PASSWORD: {{ secrets.BLUESKY_APP_PASSWORD }}
-      MASTODON_INSTANCE: {{ secrets.MASTODON_INSTANCE }}
-      MASTODON_TOKEN: {{ secrets.MASTODON_TOKEN }}
-      TELEGRAM_BOT_TOKEN: {{ secrets.TELEGRAM_BOT_TOKEN }}
-      TELEGRAM_CHANNEL: {{ secrets.TELEGRAM_CHANNEL }}
-      TELEGRAM_OWNER_CHAT_ID: {{ secrets.TELEGRAM_OWNER_CHAT_ID }}
-      DISCORD_WEBHOOK_URL: {{ secrets.DISCORD_WEBHOOK_URL }}
-      DEVTO_API_KEY: {{ secrets.DEVTO_API_KEY }}
-      HASHNODE_TOKEN: {{ secrets.HASHNODE_TOKEN }}
-      HASHNODE_PUBLICATION_ID: {{ secrets.HASHNODE_PUBLICATION_ID }}
+      DRY_RUN: ${{ github.event.inputs.dry_run || vars.DRY_RUN || 'true' }}
+      SITE_BASE_URL: ${{ vars.SITE_BASE_URL }}
+      INDEXNOW_KEY: ${{ vars.INDEXNOW_KEY }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      BLUESKY_HANDLE: ${{ secrets.BLUESKY_HANDLE }}
+      BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+      MASTODON_INSTANCE: ${{ secrets.MASTODON_INSTANCE }}
+      MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHANNEL: ${{ secrets.TELEGRAM_CHANNEL }}
+      TELEGRAM_OWNER_CHAT_ID: ${{ secrets.TELEGRAM_OWNER_CHAT_ID }}
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+      DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
+      HASHNODE_TOKEN: ${{ secrets.HASHNODE_TOKEN }}
+      HASHNODE_PUBLICATION_ID: ${{ secrets.HASHNODE_PUBLICATION_ID }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -64,7 +64,7 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh issue create --title "Manual tasks $(date -u +%F\ %H:%M)" --body-file reports/TODAY.md || true
+          gh issue create --title "Manual tasks $(date -u +%F-%H-%M)" --body-file reports/TODAY.md || true
       - name: Commit state and content
         run: |
           git config user.name "pantry-pilot-bot"
