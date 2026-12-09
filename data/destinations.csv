@@ -1,61 +1,62 @@
-id,name,category,mode,url,account_required,priority,cadence,rules_notes
-1,GitHub Pages,owned,auto,https://yourusername.github.io/pantry-pilot-marketing/,no,high,every run,Built from site/ folder
-2,Site RSS/Atom,owned,auto,https://yourusername.github.io/pantry-pilot-marketing/feed.xml,none,high,every run,Generated XML feed
-3,Sitemap + IndexNow,owned,auto,https://yourusername.github.io/pantry-pilot-marketing/sitemap.xml,none (key in vars),medium,every run,Notifies Bing / IndexNow
-4,GitHub Repo,owned,manual,https://github.com/yourusername/pantry-pilot-marketing,GitHub,medium,once,Optional: pin repo on profile
-5,GitHub Discussions,owned,manual,https://github.com/yourusername/pantry-pilot-marketing/discussions,GitHub,low,once,One-time announcement post
-6,GitHub Releases,owned,manual,https://github.com/yourusername/pantry-pilot-marketing/releases,GitHub,low,once,One-time 1.3.0 release notes
-7,Bluesky,social,auto,https://bsky.app/profile/yourhandle.bsky.social,Bluesky app password,high,daily,Official AT Protocol API - auto post allowed
-8,Mastodon,social,auto,https://mastodon.social/@yourhandle,Mastodon token,high,daily,Pick an instance - mastodon.social or fosstodon.org
-9,Telegram,social,auto,https://t.me/yourchannel,Bot token,medium,daily,Your own channel - post via Bot API
-10,Discord,social,auto,https://discord.com/channels/@me,Webhook URL,low,weekly,Your own server webhook
-11,Dev.to,blog,auto,https://dev.to/yourhandle,Dev.to API key,high,weekly,Post as dev article via API
-12,Hashnode,blog,auto,https://hashnode.com/@yourhandle,Hashnode token + publication,medium,weekly,GraphQL API - needs publication ID
-13,Threads,social,manual,https://www.threads.net/@yourhandle,account,medium,3x/week,No free posting API - post manually
-16,Instagram,social,manual,https://www.instagram.com/yourhandle,account,medium,3x/week,Use tips as Reels captions - manual
-17,TikTok,social,manual,https://www.tiktok.com/@yourhandle,account,high,4x/week,Short fridge-scan videos - manual
-18,YouTube Shorts,social,manual,https://www.youtube.com/@yourhandle,account,high,4x/week,Reuse TikTok videos - manual
-19,Pinterest,social,manual,https://www.pinterest.com/yourhandle,account,weekly,Pins for pantry tips - manual
-21,Medium,blog,manual,https://medium.com/@yourhandle,account,medium,monthly,Official API is limited - manual post
-22,Blogger,blog,manual,https://yourblog.blogspot.com,your blog,weekly,You already have blog - cross-post
-23,Substack,blog,manual,https://yoursubstack.substack.com,account,low,monthly,Newsletter version of tips
-24,Reddit r/Frugal,community,manual,https://www.reddit.com/r/Frugal/,account,medium,tips only,Self-promo only on allowed days - read rules
-25,Reddit r/budgetfood,community,manual,https://www.reddit.com/r/budgetfood/,account,medium,tips only,Read rules - value first no link spam
-26,Reddit r/MealPrepSunday,community,manual,https://www.reddit.com/r/MealPrepSunday/,account,medium,tips only,Strict on self-promo - post tip only
-27,Reddit r/FrugalMealPrep,community,manual,https://www.reddit.com/r/FrugalMealPrep/,account,low,tips only,Check current rules before posting
-28,Reddit r/androidapps,community,manual,https://www.reddit.com/r/androidapps/,account,high,once at launch,Has an app promotion thread - use that only
-29,Reddit r/Android,community,manual,https://www.reddit.com/r/Android/,account,low,once,Only if you follow 10:1 rule
-30,Reddit r/SideProject,community,manual,https://www.reddit.com/r/SideProject/,account,medium,once per month,Builder-friendly - share story
-31,Reddit r/IndieDev,community,manual,https://www.reddit.com/r/IndieDev/,account,low,once per month,Share dev story not just link
-32,Hacker News,community,manual,https://news.ycombinator.com/,account,medium,once,Only if the story is interesting - Show HN
-33,Product Hunt,directory,manual,https://www.producthunt.com/,account,high,once,Prepare graphics + first comment
-34,BetaList,directory,manual,https://betalist.com/,account,low,once,Submission queue - may take weeks
-35,AlternativeTo,directory,manual,https://alternativeto.net/,account,high,once,List as alternative to other pantry apps
-36,Slant,directory,manual,https://www.slant.co/,account,low,once,Add under pantry / grocery list
-37,SaaSHub,directory,manual,https://www.saashub.com/,account,medium,once,Free listing for SaaS / apps
-38,Uneed,directory,manual,https://www.uneed.best/,account,low,once,Free launch listing
-39,Indie Hackers,directory,manual,https://www.indiehackers.com/,account,medium,once,Product page + launch post
-40,Fazier,directory,manual,https://fazier.com/,account,low,once,Free launch directory
-41,Startup Stash,directory,manual,https://startupstash.com/,account,low,once,Submission form
-42,AppBrain,directory,manual,https://www.appbrain.com/,none,medium,once,Auto-lists from Google Play
-43,APKPure,directory,manual,https://apkpure.com/,account,low,optional,Only distribute if you want mirrors
-44,Aptoide,directory,manual,https://en.aptoide.com/,account,low,optional,Alternative Android store
-45,Amazon Appstore,directory,manual,https://developer.amazon.com/apps-and-games,account,medium,optional,Needs APK upload
-46,Huawei AppGallery,directory,manual,https://developer.huawei.com/consumer/en/,account,low,optional,Needs APK upload
-47,SlideME,directory,manual,https://slideme.org/,account,low,optional,Alternative store
-49,Google Play Listing,owned,manual,https://play.google.com/store/apps/details?id=com.yourapp.pantrypilot,Play Console,high,monthly,Keywords + screenshots update
-50,Google Search Console,owned,manual,https://search.google.com/search-console,Google account,high,once,Verify site + submit sitemap
-51,Quora,community,manual,https://www.quora.com/,account,low,weekly,Answer food waste / budget questions
-53,Nextdoor,community,manual,https://nextdoor.com/,account,low,occasional,Neighborhood tips - no spam
-54,Meetup / Local,community,manual,https://www.meetup.com/,account,low,occasional,Offer a short pantry talk
-55,University Groups,community,manual,https://discord.com/,account,low,occasional,Ask admin before posting
-56,Food Blog Outreach,outreach,manual,generated,email,medium,weekly,Personalized email - no mass spam
-57,Frugal Living Outreach,outreach,manual,generated,email,medium,weekly,Offer free app for review
-58,App Review Outreach,outreach,manual,generated,email,medium,monthly,Pitch tip + press kit
-59,Press Kit,owned,auto,generated,none,high,every run,site/press-kit page auto-built
-60,Google AI Overview,owned,manual,https://search.google.com/,Google account,low,once,Track food waste queries
-61,Review Request,owned,manual,in-app,app update,high,once,Ask for Play rating after 3 uses
-62,Referral / Share,owned,auto,generated,none,medium,every run,Share link in every post footer
-63,Seasonal Campaign,owned,auto,generated,none,medium,monthly,Back-to-school / New Year posts
-64,Email Signup,owned,manual,https://github.com/yourusername/pantry-pilot-marketing,GitHub Pages,low,once,Link to Play Store from site
-65,Stack / Anchor Blog,blog,manual,https://dev.to/yourhandle,account,low,monthly,Technical posts about building app
+id,name,category,mode,url,account_required,priority,cadence,rules_note,excluded
+1,GitHub Pages,owned,auto,https://yourusername.github.io/pantry-pilot-marketing/,no,high,every run,Built from site/ folder,FALSE
+2,Site RSS/Atom,owned,auto,https://yourusername.github.io/pantry-pilot-marketing/feed.xml,none,high,every run,Generated XML feed,FALSE
+3,Sitemap + IndexNow,owned,auto,https://yourusername.github.io/pantry-pilot-marketing/sitemap.xml,none (key in vars),medium,every run,Notifies Bing / IndexNow,FALSE
+4,GitHub Repo,owned,manual,https://github.com/yourusername/pantry-pilot-marketing,GitHub,medium,once,Optional: pin repo on profile,FALSE
+5,GitHub Discussions,owned,manual,https://github.com/yourusername/pantry-pilot-marketing/discussions,GitHub,low,once,One-time announcement post,FALSE
+6,GitHub Releases,owned,manual,https://github.com/yourusername/pantry-pilot-marketing/releases,GitHub,low,once,One-time 1.3.0 release notes,FALSE
+7,Bluesky,social,auto,https://bsky.app/profile/yourhandle.bsky.social,Bluesky app password,high,daily,Official AT Protocol API - auto post allowed,FALSE
+8,Mastodon,social,auto,https://mastodon.social/@yourhandle,Mastodon token,high,daily,Pick an instance - mastodon.social or fosstodon.org,FALSE
+9,Telegram,social,auto,https://t.me/yourchannel,Bot token,medium,daily,Your own channel - post via Bot API,FALSE
+10,Discord,social,auto,https://discord.com/channels/@me,Webhook URL,low,weekly,Your own server webhook,FALSE
+11,Dev.to,blog,auto,https://dev.to/yourhandle,Dev.to API key,high,weekly,Post as dev article via API,FALSE
+12,Hashnode,blog,auto,https://hashnode.com/@yourhandle,Hashnode token + publication,medium,weekly,GraphQL API - needs publication ID,FALSE
+13,Threads,social,manual,https://www.threads.net/@yourhandle,account,medium,3x/week,No free posting API - post manually,FALSE
+16,Instagram,social,manual,https://www.instagram.com/yourhandle,account,medium,3x/week,Use tips as Reels captions - manual,FALSE
+17,TikTok,social,manual,https://www.tiktok.com/@yourhandle,account,high,4x/week,Short fridge-scan videos - manual,FALSE
+18,YouTube Shorts,social,manual,https://www.youtube.com/@yourhandle,account,high,4x/week,Reuse TikTok videos - manual,FALSE
+19,Pinterest,social,manual,https://www.pinterest.com/yourhandle,account,weekly,Pins for pantry tips - manual,FALSE
+21,Medium,blog,manual,https://medium.com/@yourhandle,account,medium,monthly,Official API is limited - manual post,FALSE
+22,Blogger,blog,manual,https://yourblog.blogspot.com,your blog,weekly,You already have blog - cross-post,FALSE
+23,Substack,blog,manual,https://yoursubstack.substack.com,account,low,monthly,Newsletter version of tips,FALSE
+24,Reddit r/Frugal,community,manual,https://www.reddit.com/r/Frugal/,account,medium,tips only,Self-promo only on allowed days - read rules,FALSE
+25,Reddit r/budgetfood,community,manual,https://www.reddit.com/r/budgetfood/,account,medium,tips only,Read rules - value first no link spam,FALSE
+26,Reddit r/MealPrepSunday,community,manual,https://www.reddit.com/r/MealPrepSunday/,account,medium,tips only,Strict on self-promo - post tip only,FALSE
+27,Reddit r/FrugalMealPrep,community,manual,https://www.reddit.com/r/FrugalMealPrep/,account,low,tips only,Check current rules before posting,FALSE
+28,Reddit r/androidapps,community,manual,https://www.reddit.com/r/androidapps/,account,high,once at launch,Has an app promotion thread - use that only,FALSE
+29,Reddit r/Android,community,manual,https://www.reddit.com/r/Android/,account,low,once,Only if you follow 10:1 rule,FALSE
+30,Reddit r/SideProject,community,manual,https://www.reddit.com/r/SideProject/,account,medium,once per month,Builder-friendly - share story,FALSE
+31,Reddit r/IndieDev,community,manual,https://www.reddit.com/r/IndieDev/,account,low,once per month,Share dev story not just link,FALSE
+32,Hacker News,community,manual,https://news.ycombinator.com/,account,medium,once,Only if the story is interesting - Show HN,FALSE
+33,Product Hunt,directory,manual,https://www.producthunt.com/,account,high,once,Prepare graphics + first comment,FALSE
+34,BetaList,directory,manual,https://betalist.com/,account,low,once,Submission queue - may take weeks,FALSE
+35,AlternativeTo,directory,manual,https://alternativeto.net/,account,high,once,List as alternative to other pantry apps,FALSE
+36,Slant,directory,manual,https://www.slant.co/,account,low,once,Add under pantry / grocery list,FALSE
+37,SaaSHub,directory,manual,https://www.saashub.com/,account,medium,once,Free listing for SaaS / apps,FALSE
+38,Uneed,directory,manual,https://www.uneed.best/,account,low,once,Free launch listing,FALSE
+39,Indie Hackers,directory,manual,https://www.indiehackers.com/,account,medium,once,Product page + launch post,FALSE
+40,Fazier,directory,manual,https://fazier.com/,account,low,once,Free launch directory,FALSE
+41,Startup Stash,directory,manual,https://startupstash.com/,account,low,once,Submission form,FALSE
+42,AppBrain,directory,manual,https://www.appbrain.com/,none,medium,once,Auto-lists from Google Play,FALSE
+43,APKPure,directory,manual,https://apkpure.com/,account,low,optional,Only distribute if you want mirrors,FALSE
+44,Aptoide,directory,manual,https://en.aptoide.com/,account,low,optional,Alternative Android store,FALSE
+45,Amazon Appstore,directory,manual,https://developer.amazon.com/apps-and-games,account,medium,optional,Needs APK upload,FALSE
+46,Huawei AppGallery,directory,manual,https://developer.huawei.com/consumer/en/,account,low,optional,Needs APK upload,FALSE
+47,SlideME,directory,manual,https://slideme.org/,account,low,optional,Alternative store,FALSE
+49,Google Play Listing,owned,manual,https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app,Play Console,high,monthly,Keywords + screenshots update,FALSE
+50,Google Search Console,owned,manual,https://search.google.com/search-console,Google account,high,once,Verify site + submit sitemap,FALSE
+51,Quora,community,manual,https://www.quora.com/,account,low,weekly,Answer food waste / budget questions,FALSE
+53,Nextdoor,community,manual,https://nextdoor.com/,account,low,occasional,Neighborhood tips - no spam,FALSE
+54,Meetup / Local,community,manual,https://www.meetup.com/,account,low,occasional,Offer a short pantry talk,FALSE
+55,University Groups,community,manual,https://discord.com/,account,low,occasional,Ask admin before posting,FALSE
+56,Food Blog Outreach,outreach,manual,generated,email,medium,weekly,Personalized email - no mass spam,FALSE
+57,Frugal Living Outreach,outreach,manual,generated,email,medium,weekly,Offer free app for review,FALSE
+58,App Review Outreach,outreach,manual,generated,email,medium,monthly,Pitch tip + press kit,FALSE
+59,Press Kit,owned,auto,generated,none,high,every run,site/press-kit page auto-built,FALSE
+60,Google AI Overview,owned,manual,https://search.google.com/,Google account,low,once,Track food waste queries,FALSE
+61,Review Request,owned,manual,in-app,app update,high,once,Ask for Play rating after 3 uses,FALSE
+62,Referral / Share,owned,auto,generated,none,medium,every run,Share link in every post footer,FALSE
+63,Seasonal Campaign,owned,auto,generated,none,medium,monthly,Back-to-school / New Year posts,FALSE
+64,Email Signup,owned,manual,https://github.com/yourusername/pantry-pilot-marketing,GitHub Pages,low,once,Link to Play Store from site,FALSE
+65,Stack / Anchor Blog,blog,manual,https://dev.to/yourhandle,account,low,monthly,Technical posts about building app,FALSE
+Show quoted text
