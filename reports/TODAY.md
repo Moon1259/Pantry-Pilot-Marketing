@@ -1,54 +1,54 @@
-# Manual tasks for this run (2026-12-09T18:16 UTC)
+# Manual tasks for this run (2026-12-09T18:39 UTC)
 
-5 of 38 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
+5 of 33 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
 
-## Instagram (medium)
-- Open: https://www.instagram.com/yourhandle
-- Rules: Use tips as Reels captions - manual
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=instagram&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+## Reddit r/SideProject (medium)
+- Open: https://www.reddit.com/r/SideProject/
+- Rules: Builder-friendly - share story
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=reddit_r_sideproject&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry`
 - Text:
 
 ```
-Scan your fridge in seconds. Scan items as you unpack groceries so expiry dates are tracked from day one. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=instagram&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan
+(no link, share the tip) Shop your pantry before you shop the store:
 ```
 
-## Medium (medium)
-- Open: https://medium.com/@yourhandle
-- Rules: Official API is limited - manual post
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=medium&utm_medium=blog&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+## Hacker News (medium)
+- Open: https://news.ycombinator.com/
+- Rules: Only if the story is interesting - Show HN
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=hacker_news&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry`
 - Text:
 
 ```
-Scan your fridge in seconds. Scan items as you unpack groceries so expiry dates are tracked from day one. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=medium&utm_medium=blog&utm_campaign=pp_launch_2026&utm_content=fridge-scan
+(no link, share the tip) Shop your pantry before you shop the store:
 ```
 
-## Reddit r/Frugal (medium)
-- Open: https://www.reddit.com/r/Frugal/
-- Rules: Self-promo only on allowed days - read rules
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=reddit_r_frugal&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+## SaaSHub (medium)
+- Open: https://www.saashub.com/
+- Rules: Free listing for SaaS / apps
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=saashub&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry`
 - Text:
 
 ```
-(no link, share the tip) Scan your fridge in seconds:
+Shop your pantry before you shop the store. Check your inventory first, then write the grocery list. You will skip duplicates and impulse buys. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=saashub&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry
 ```
 
-## Reddit r/budgetfood (medium)
-- Open: https://www.reddit.com/r/budgetfood/
-- Rules: Read rules - value first no link spam
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=reddit_r_budgetfood&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+## Indie Hackers (medium)
+- Open: https://www.indiehackers.com/
+- Rules: Product page + launch post
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=indie_hackers&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry`
 - Text:
 
 ```
-(no link, share the tip) Scan your fridge in seconds:
+Shop your pantry before you shop the store. Check your inventory first, then write the grocery list. You will skip duplicates and impulse buys. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=indie_hackers&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry
 ```
 
-## Reddit r/MealPrepSunday (medium)
-- Open: https://www.reddit.com/r/MealPrepSunday/
-- Rules: Strict on self-promo - post tip only
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=reddit_r_mealprepsunday&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+## AppBrain (medium)
+- Open: https://www.appbrain.com/
+- Rules: Auto-lists from Google Play
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=appbrain&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry`
 - Text:
 
 ```
-(no link, share the tip) Scan your fridge in seconds:
+Shop your pantry before you shop the store. Check your inventory first, then write the grocery list. You will skip duplicates and impulse buys. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=appbrain&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry
 ```
 
