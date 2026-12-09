@@ -1,54 +1,54 @@
-# Manual tasks for this run (2026-12-09T17:29 UTC)
+# Manual tasks for this run (2026-12-09T18:16 UTC)
 
-5 of 43 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
+5 of 38 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
 
-## Google Play Listing (high)
-- Open: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app
-- Rules: Keywords + screenshots update
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=google_play_listing&utm_medium=owned&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+## Instagram (medium)
+- Open: https://www.instagram.com/yourhandle
+- Rules: Use tips as Reels captions - manual
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=instagram&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
 - Text:
 
 ```
-(setup task, no post text needed. Follow the rules above.)
+Scan your fridge in seconds. Scan items as you unpack groceries so expiry dates are tracked from day one. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=instagram&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan
 ```
 
-## Google Search Console (high)
-- Open: https://search.google.com/search-console
-- Rules: Verify site + submit sitemap
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=google_search_console&utm_medium=owned&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+## Medium (medium)
+- Open: https://medium.com/@yourhandle
+- Rules: Official API is limited - manual post
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=medium&utm_medium=blog&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
 - Text:
 
 ```
-(setup task, no post text needed. Follow the rules above.)
+Scan your fridge in seconds. Scan items as you unpack groceries so expiry dates are tracked from day one. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=medium&utm_medium=blog&utm_campaign=pp_launch_2026&utm_content=fridge-scan
 ```
 
-## Review Request (high)
-- Open: in-app
-- Rules: Ask for Play rating after 3 uses
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=review_request&utm_medium=owned&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+## Reddit r/Frugal (medium)
+- Open: https://www.reddit.com/r/Frugal/
+- Rules: Self-promo only on allowed days - read rules
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=reddit_r_frugal&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
 - Text:
 
 ```
-(setup task, no post text needed. Follow the rules above.)
+(no link, share the tip) Scan your fridge in seconds:
 ```
 
-## GitHub Repo (medium)
-- Open: https://github.com/yourusername/pantry-pilot-marketing
-- Rules: Optional: pin repo on profile
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=github_repo&utm_medium=owned&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+## Reddit r/budgetfood (medium)
+- Open: https://www.reddit.com/r/budgetfood/
+- Rules: Read rules - value first no link spam
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=reddit_r_budgetfood&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
 - Text:
 
 ```
-(setup task, no post text needed. Follow the rules above.)
+(no link, share the tip) Scan your fridge in seconds:
 ```
 
-## Threads (medium)
-- Open: https://www.threads.net/@yourhandle
-- Rules: No free posting API - post manually
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=threads&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+## Reddit r/MealPrepSunday (medium)
+- Open: https://www.reddit.com/r/MealPrepSunday/
+- Rules: Strict on self-promo - post tip only
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=reddit_r_mealprepsunday&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
 - Text:
 
 ```
-Scan your fridge in seconds. Scan items as you unpack groceries so expiry dates are tracked from day one. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=threads&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan
+(no link, share the tip) Scan your fridge in seconds:
 ```
 
