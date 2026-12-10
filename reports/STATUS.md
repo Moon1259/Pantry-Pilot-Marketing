@@ -1,12 +1,13 @@
-# Status (2026-12-10T04:58:36+00:00)
+# Status (2026-12-10T10:38:18+00:00)
 
 - Destinations in plan: 61 (auto 12, manual 48)
-- Total auto posts: 0
+- Total auto posts: 2
 
 ## Posts by channel
 
-- none yet
+- bluesky: 1
+- mastodon: 1
 
-- Manual destinations assigned so far: 25
+- Manual destinations assigned so far: 30
 
 Installs by source: see Play Console > Statistics > Acquisition (UTM).
