@@ -15,7 +15,6 @@ DRY = is_dry_run()
 MAX_POSTS = CONFIG["publishing"]["max_auto_posts_per_run"]
 MIN_HOURS = CONFIG["publishing"]["min_hours_between_posts_same_channel"]
 
-
 def http(url, data=None, headers=None, method=None):
     body = json.dumps(data).encode() if data is not None else None
     h = {"Content-Type": "application/json", **(headers or {})}
@@ -23,7 +22,6 @@ def http(url, data=None, headers=None, method=None):
     with urllib.request.urlopen(req, timeout=60) as r:
         raw = r.read()
         return json.loads(raw) if raw else {}
-
 
 def post_bluesky(item):
     handle, pw = os.getenv("BLUESKY_HANDLE"), os.getenv("BLUESKY_APP_PASSWORD")
@@ -47,15 +45,14 @@ def post_bluesky(item):
                 {"repo": s["did"], "collection": "app.bsky.feed.post", "record": record},
                 {"Authorization": f"Bearer {s['accessJwt']}"})
 
-
 def post_mastodon(item):
     inst, tok = os.getenv("MASTODON_INSTANCE"), os.getenv("MASTODON_TOKEN")
     if not (inst and tok):
         return None
+    inst = inst.replace("https://", "").replace("http://", "").rstrip("/")
     return http(f"https://{inst}/api/v1/statuses",
                 {"status": f"{item['short']}\n\n{item['hashtags']}", "visibility": "public"},
                 {"Authorization": f"Bearer {tok}"})
-
 
 def post_telegram(item):
     tok, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHANNEL")
@@ -63,13 +60,11 @@ def post_telegram(item):
         return None
     return http(f"https://api.telegram.org/bot{tok}/sendMessage", {"chat_id": chat, "text": item["short"]})
 
-
 def post_discord(item):
     hook = os.getenv("DISCORD_WEBHOOK_URL")
     if not hook:
         return None
     return http(hook, {"content": item["short"]})
-
 
 def post_devto(item):
     key = os.getenv("DEVTO_API_KEY")
@@ -79,7 +74,6 @@ def post_devto(item):
                            "published": True, "tags": ["android", "productivity", "foodwaste"]}}
     return http("https://dev.to/api/articles", article, {"api-key": key})
 
-
 def post_hashnode(item):
     tok, pub = os.getenv("HASHNODE_TOKEN"), os.getenv("HASHNODE_PUBLICATION_ID")
     if not (tok and pub):
@@ -88,14 +82,11 @@ def post_hashnode(item):
     v = {"i": {"title": item["title"], "contentMarkdown": item["long_md"], "publicationId": pub}}
     return http("https://gql.hashnode.com", {"query": q, "variables": v}, {"Authorization": tok})
 
-
 HANDLERS = {"bluesky": post_bluesky, "mastodon": post_mastodon, "telegram": post_telegram,
             "discord": post_discord, "devto": post_devto, "hashnode": post_hashnode}
 
-
 def hours_since(iso):
     return (datetime.now(timezone.utc) - datetime.fromisoformat(iso)).total_seconds() / 3600
-
 
 def main():
     state = load_state()
@@ -132,7 +123,6 @@ def main():
         sent += 1
         print(f"posted to {ch}")
     save_state(state)
-
 
 if __name__ == "__main__":
     main()
