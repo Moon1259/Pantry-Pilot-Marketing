@@ -113,8 +113,19 @@ def post_hashnode(item):
         return res
     raise last_err if last_err else Exception("Hashnode failed")
 
+def post_blogger(item):
+    webapp = os.getenv("BLOGGER_WEBAPP_URL")
+    if not webapp:
+        return None
+    html = item["long_md"].replace("\n\n", "</p><p>").replace("\n", "<br>")
+    html = f"<p>{html}</p><p><a href='{item['link']}'>Get Pantry Pilot on Google Play</a></p>"
+    return http(webapp.strip(), {"secret": "pantry123", "title": item["title"], "content": html}, method="POST")
+
+
 HANDLERS = {"bluesky": post_bluesky, "mastodon": post_mastodon, "telegram": post_telegram,
-            "discord": post_discord, "devto": post_devto, "hashnode": post_hashnode}
+            "discord": post_discord, "devto": post_devto, "hashnode": post_hashnode,
+            "blogger": post_blogger}
+
 
 def hours_since(iso):
     return (datetime.now(timezone.utc) - datetime.fromisoformat(iso)).total_seconds() / 3600
