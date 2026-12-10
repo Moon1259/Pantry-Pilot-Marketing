@@ -1,54 +1,54 @@
-# Manual tasks for this run (2026-12-10T12:26 UTC)
+# Manual tasks for this run (2026-12-10T19:14 UTC)
 
-5 of 13 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
+5 of 8 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
 
-## APKPure (low)
-- Open: https://apkpure.com/
-- Rules: Only distribute if you want mirrors
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=apkpure&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries`
+## Nextdoor (low)
+- Open: https://nextdoor.com/
+- Rules: Neighborhood tips - no spam
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=nextdoor&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=sunday-reset`
 - Text:
 
 ```
-Grocery budget tips for students and roommates. Share one list with roommates so you stop buying the same milk twice. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=apkpure&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries
+(no link, share the tip) A 10 minute Sunday pantry reset:
 ```
 
-## Aptoide (low)
-- Open: https://en.aptoide.com/
-- Rules: Alternative Android store
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=aptoide&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries`
+## Meetup / Local (low)
+- Open: https://www.meetup.com/
+- Rules: Offer a short pantry talk
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=meetup___local&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=sunday-reset`
 - Text:
 
 ```
-Grocery budget tips for students and roommates. Share one list with roommates so you stop buying the same milk twice. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=aptoide&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries
+(no link, share the tip) A 10 minute Sunday pantry reset:
 ```
 
-## Huawei AppGallery (low)
-- Open: https://developer.huawei.com/consumer/en/
-- Rules: Needs APK upload
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=huawei_appgallery&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries`
+## University Groups (low)
+- Open: https://discord.com/
+- Rules: Ask admin before posting
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=university_groups&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=sunday-reset`
 - Text:
 
 ```
-Grocery budget tips for students and roommates. Share one list with roommates so you stop buying the same milk twice. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=huawei_appgallery&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries
+(no link, share the tip) A 10 minute Sunday pantry reset:
 ```
 
-## SlideME (low)
-- Open: https://slideme.org/
-- Rules: Alternative store
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=slideme&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries`
+## Google AI Overview (low)
+- Open: https://search.google.com/
+- Rules: Track food waste queries
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=google_ai_overview&utm_medium=owned&utm_campaign=pp_launch_2026&utm_content=sunday-reset`
 - Text:
 
 ```
-Grocery budget tips for students and roommates. Share one list with roommates so you stop buying the same milk twice. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=slideme&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries
+(setup task, no post text needed. Follow the rules above.)
 ```
 
-## Quora (low)
-- Open: https://www.quora.com/
-- Rules: Answer food waste / budget questions
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=quora&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=student-groceries`
+## Email Signup (low)
+- Open: https://github.com/yourusername/pantry-pilot-marketing
+- Rules: Link to Play Store from site
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=email_signup&utm_medium=owned&utm_campaign=pp_launch_2026&utm_content=sunday-reset`
 - Text:
 
 ```
-(no link, share the tip) Grocery budget tips for students and roommates:
+(setup task, no post text needed. Follow the rules above.)
 ```
 
