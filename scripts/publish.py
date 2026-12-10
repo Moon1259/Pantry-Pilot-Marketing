@@ -97,12 +97,21 @@ def post_hashnode(item):
     pub = pub.strip()
     q = "mutation($i: PublishPostInput!){publishPost(input:$i){post{url}}}"
     v = {"i": {"title": item["title"], "contentMarkdown": item["long_md"], "publicationId": pub, "tags": [{"slug": "productivity"}, {"slug": "food"}, {"slug": "android"}]}}
-    res = http("https://gql.hashnode.com", {"query": q, "variables": v}, {"Authorization": f"Bearer {tok}"})
-    if isinstance(res, dict) and res.get("errors"):
-        raise Exception(f"Hashnode GraphQL error: {res['errors']}")
-    if isinstance(res, dict) and not res.get("data", {}).get("publishPost"):
-        raise Exception(f"Hashnode no post returned: {res}")
-    return res
+    headers = {"Authorization": f"Bearer {tok}", "Accept": "application/json"}
+    payload = {"query": q, "variables": v}
+    last_err = None
+    for url in ["https://gql.hashnode.com/", "https://api.hashnode.com/"]:
+        try:
+            res = http(url, payload, headers, method="POST")
+        except Exception as e:
+            last_err = e
+            continue
+        if isinstance(res, dict) and res.get("errors"):
+            raise Exception(f"Hashnode GraphQL error: {res['errors']}")
+        if isinstance(res, dict) and not res.get("data", {}).get("publishPost"):
+            raise Exception(f"Hashnode no post returned: {res}")
+        return res
+    raise last_err if last_err else Exception("Hashnode failed")
 
 HANDLERS = {"bluesky": post_bluesky, "mastodon": post_mastodon, "telegram": post_telegram,
             "discord": post_discord, "devto": post_devto, "hashnode": post_hashnode}
