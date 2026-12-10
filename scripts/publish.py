@@ -19,9 +19,24 @@ def http(url, data=None, headers=None, method=None):
     body = json.dumps(data).encode() if data is not None else None
     h = {"Content-Type": "application/json", "User-Agent": "Pantry-Pilot-Marketing/1.0 (https://moon1259.github.io/Pantry-Pilot-Marketing/)", **(headers or {})}
     req = urllib.request.Request(url, data=body, headers=h, method=method)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        raw = r.read()
-        return json.loads(raw) if raw else {}
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            raw = r.read()
+            if not raw:
+                return {}
+            try:
+                return json.loads(raw)
+            except Exception:
+                raise Exception(f"Invalid JSON response: {raw[:200]!r}")
+    except urllib.error.HTTPError as e:
+        raw = e.read()
+        try:
+            err = json.loads(raw) if raw else {}
+            raise Exception(f"HTTP {e.code}: {err}")
+        except Exception as ex:
+            if "HTTP" in str(ex):
+                raise ex
+            raise Exception(f"HTTP {e.code}: {raw[:300]!r}")
 
 def post_bluesky(item):
     handle, pw = os.getenv("BLUESKY_HANDLE"), os.getenv("BLUESKY_APP_PASSWORD")
@@ -78,9 +93,16 @@ def post_hashnode(item):
     tok, pub = os.getenv("HASHNODE_TOKEN"), os.getenv("HASHNODE_PUBLICATION_ID")
     if not (tok and pub):
         return None
+    tok = tok.strip()
+    pub = pub.strip()
     q = "mutation($i: PublishPostInput!){publishPost(input:$i){post{url}}}"
-    v = {"i": {"title": item["title"], "contentMarkdown": item["long_md"], "publicationId": pub}}
-    return http("https://gql.hashnode.com", {"query": q, "variables": v}, {"Authorization": tok})
+    v = {"i": {"title": item["title"], "contentMarkdown": item["long_md"], "publicationId": pub, "tags": [{"slug": "productivity"}, {"slug": "food"}, {"slug": "android"}]}}
+    res = http("https://gql.hashnode.com", {"query": q, "variables": v}, {"Authorization": f"Bearer {tok}"})
+    if isinstance(res, dict) and res.get("errors"):
+        raise Exception(f"Hashnode GraphQL error: {res['errors']}")
+    if isinstance(res, dict) and not res.get("data", {}).get("publishPost"):
+        raise Exception(f"Hashnode no post returned: {res}")
+    return res
 
 HANDLERS = {"bluesky": post_bluesky, "mastodon": post_mastodon, "telegram": post_telegram,
             "discord": post_discord, "devto": post_devto, "hashnode": post_hashnode}
