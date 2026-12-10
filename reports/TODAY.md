@@ -1,54 +1,54 @@
-# Manual tasks for this run (2026-12-09T18:39 UTC)
+# Manual tasks for this run (2026-12-10T04:58 UTC)
 
-5 of 33 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
+5 of 28 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
 
-## Reddit r/SideProject (medium)
-- Open: https://www.reddit.com/r/SideProject/
-- Rules: Builder-friendly - share story
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=reddit_r_sideproject&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry`
+## Amazon Appstore (medium)
+- Open: https://developer.amazon.com/apps-and-games
+- Rules: Needs APK upload
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=amazon_appstore&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=freezer-rescue`
 - Text:
 
 ```
-(no link, share the tip) Shop your pantry before you shop the store:
+Freezer rescue: what to freeze before it expires. Bread, cooked rice, chopped herbs and many cooked meals freeze well. Freeze them a day or two before the date. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=amazon_appstore&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=freezer-rescue
 ```
 
-## Hacker News (medium)
-- Open: https://news.ycombinator.com/
-- Rules: Only if the story is interesting - Show HN
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=hacker_news&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry`
+## Food Blog Outreach (medium)
+- Open: generated
+- Rules: Personalized email - no mass spam
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=food_blog_outreach&utm_medium=outreach&utm_campaign=pp_launch_2026&utm_content=freezer-rescue`
 - Text:
 
 ```
-(no link, share the tip) Shop your pantry before you shop the store:
+Hi, I'm Umair Labs. I built Pantry Pilot, a free productivity app that tracks pantry expiry dates and grocery lists. Happy to share a free copy or a quick tip for your audience. https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=outreach&utm_medium=outreach&utm_campaign=pp_launch_2026
 ```
 
-## SaaSHub (medium)
-- Open: https://www.saashub.com/
-- Rules: Free listing for SaaS / apps
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=saashub&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry`
+## Frugal Living Outreach (medium)
+- Open: generated
+- Rules: Offer free app for review
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=frugal_living_outreach&utm_medium=outreach&utm_campaign=pp_launch_2026&utm_content=freezer-rescue`
 - Text:
 
 ```
-Shop your pantry before you shop the store. Check your inventory first, then write the grocery list. You will skip duplicates and impulse buys. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=saashub&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry
+Hi, I'm Umair Labs. I built Pantry Pilot, a free productivity app that tracks pantry expiry dates and grocery lists. Happy to share a free copy or a quick tip for your audience. https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=outreach&utm_medium=outreach&utm_campaign=pp_launch_2026
 ```
 
-## Indie Hackers (medium)
-- Open: https://www.indiehackers.com/
-- Rules: Product page + launch post
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=indie_hackers&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry`
+## App Review Outreach (medium)
+- Open: generated
+- Rules: Pitch tip + press kit
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=app_review_outreach&utm_medium=outreach&utm_campaign=pp_launch_2026&utm_content=freezer-rescue`
 - Text:
 
 ```
-Shop your pantry before you shop the store. Check your inventory first, then write the grocery list. You will skip duplicates and impulse buys. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=indie_hackers&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry
+Hi, I'm Umair Labs. I built Pantry Pilot, a free productivity app that tracks pantry expiry dates and grocery lists. Happy to share a free copy or a quick tip for your audience. https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=outreach&utm_medium=outreach&utm_campaign=pp_launch_2026
 ```
 
-## AppBrain (medium)
-- Open: https://www.appbrain.com/
-- Rules: Auto-lists from Google Play
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=appbrain&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry`
+## GitHub Discussions (low)
+- Open: https://github.com/yourusername/pantry-pilot-marketing/discussions
+- Rules: One-time announcement post
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=github_discussions&utm_medium=owned&utm_campaign=pp_launch_2026&utm_content=freezer-rescue`
 - Text:
 
 ```
-Shop your pantry before you shop the store. Check your inventory first, then write the grocery list. You will skip duplicates and impulse buys. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=appbrain&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=shop-your-pantry
+(setup task, no post text needed. Follow the rules above.)
 ```
 

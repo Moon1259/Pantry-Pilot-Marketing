@@ -1,4 +1,4 @@
-# Status (2026-12-09T18:39:57+00:00)
+# Status (2026-12-10T04:58:36+00:00)
 
 - Destinations in plan: 61 (auto 12, manual 48)
 - Total auto posts: 0
@@ -7,6 +7,6 @@
 
 - none yet
 
-- Manual destinations assigned so far: 20
+- Manual destinations assigned so far: 25
 
 Installs by source: see Play Console > Statistics > Acquisition (UTM).
