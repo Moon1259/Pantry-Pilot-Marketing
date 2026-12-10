@@ -17,7 +17,7 @@ MIN_HOURS = CONFIG["publishing"]["min_hours_between_posts_same_channel"]
 
 def http(url, data=None, headers=None, method=None):
     body = json.dumps(data).encode() if data is not None else None
-    h = {"Content-Type": "application/json", **(headers or {})}
+    h = {"Content-Type": "application/json", "User-Agent": "Pantry-Pilot-Marketing/1.0 (https://moon1259.github.io/Pantry-Pilot-Marketing/)", **(headers or {})}
     req = urllib.request.Request(url, data=body, headers=h, method=method)
     with urllib.request.urlopen(req, timeout=60) as r:
         raw = r.read()
