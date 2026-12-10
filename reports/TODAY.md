@@ -1,54 +1,54 @@
-# Manual tasks for this run (2026-12-10T10:38 UTC)
+# Manual tasks for this run (2026-12-10T11:57 UTC)
 
-5 of 23 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
+5 of 18 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
 
-## GitHub Releases (low)
-- Open: https://github.com/yourusername/pantry-pilot-marketing/releases
-- Rules: One-time 1.3.0 release notes
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=github_releases&utm_medium=owned&utm_campaign=pp_launch_2026&utm_content=meal-plan-leftovers`
+## BetaList (low)
+- Open: https://betalist.com/
+- Rules: Submission queue - may take weeks
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=betalist&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries`
 - Text:
 
 ```
-(setup task, no post text needed. Follow the rules above.)
+Grocery budget tips for students and roommates. Share one list with roommates so you stop buying the same milk twice. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=betalist&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries
 ```
 
-## Substack (low)
-- Open: https://yoursubstack.substack.com
-- Rules: Newsletter version of tips
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=substack&utm_medium=blog&utm_campaign=pp_launch_2026&utm_content=meal-plan-leftovers`
+## Slant (low)
+- Open: https://www.slant.co/
+- Rules: Add under pantry / grocery list
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=slant&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries`
 - Text:
 
 ```
-Plan meals around what you already own. Start the week by listing what needs using up, then pick meals around it. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=substack&utm_medium=blog&utm_campaign=pp_launch_2026&utm_content=meal-plan-leftovers
+Grocery budget tips for students and roommates. Share one list with roommates so you stop buying the same milk twice. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=slant&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries
 ```
 
-## Reddit r/FrugalMealPrep (low)
-- Open: https://www.reddit.com/r/FrugalMealPrep/
-- Rules: Check current rules before posting
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=reddit_r_frugalmealprep&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=meal-plan-leftovers`
+## Uneed (low)
+- Open: https://www.uneed.best/
+- Rules: Free launch listing
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=uneed&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries`
 - Text:
 
 ```
-(no link, share the tip) Plan meals around what you already own:
+Grocery budget tips for students and roommates. Share one list with roommates so you stop buying the same milk twice. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=uneed&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries
 ```
 
-## Reddit r/Android (low)
-- Open: https://www.reddit.com/r/Android/
-- Rules: Only if you follow 10:1 rule
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=reddit_r_android&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=meal-plan-leftovers`
+## Fazier (low)
+- Open: https://fazier.com/
+- Rules: Free launch directory
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=fazier&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries`
 - Text:
 
 ```
-(no link, share the tip) Plan meals around what you already own:
+Grocery budget tips for students and roommates. Share one list with roommates so you stop buying the same milk twice. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=fazier&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries
 ```
 
-## Reddit r/IndieDev (low)
-- Open: https://www.reddit.com/r/IndieDev/
-- Rules: Share dev story not just link
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=reddit_r_indiedev&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=meal-plan-leftovers`
+## Startup Stash (low)
+- Open: https://startupstash.com/
+- Rules: Submission form
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=startup_stash&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries`
 - Text:
 
 ```
-(no link, share the tip) Plan meals around what you already own:
+Grocery budget tips for students and roommates. Share one list with roommates so you stop buying the same milk twice. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=startup_stash&utm_medium=directory&utm_campaign=pp_launch_2026&utm_content=student-groceries
 ```
 
