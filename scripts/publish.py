@@ -103,12 +103,12 @@ def post_hashnode(item):
         return None
     tok = tok.strip()
     pub = pub.strip()
-    # FIX: Sirf sahi wala URL - api.hashnode.com band hai, is liye hata diya
+    # FIX: Purana gql.hashnode.com band hai, ab gql-beta hai. Tags ko name+slug chahiye.
     q = "mutation PublishPost($input: PublishPostInput!) { publishPost(input: $input) { post { url slug } } }"
-    v = {"input": {"title": item["title"], "contentMarkdown": item["long_md"], "publicationId": pub, "tags": [{"slug": "productivity"}, {"slug": "food"}, {"slug": "android"}]}}
+    v = {"input": {"title": item["title"], "contentMarkdown": item["long_md"], "publicationId": pub, "tags": [{"name": "Productivity", "slug": "productivity"}, {"name": "Food", "slug": "food"}, {"name": "Android", "slug": "android"}]}}
     headers = {"Authorization": tok, "Accept": "application/json"}
     payload = {"query": q, "variables": v}
-    res = http("https://gql.hashnode.com", payload, headers, method="POST")
+    res = http("https://gql-beta.hashnode.com/", payload, headers, method="POST")
     if isinstance(res, dict) and res.get("errors"):
         raise Exception(f"Hashnode GraphQL error: {res['errors']}")
     if isinstance(res, dict) and not res.get("data", {}).get("publishPost"):
@@ -124,16 +124,28 @@ def post_blogger(item):
         return None
     html = item["long_md"].replace("\n\n", "</p><p>").replace("\n", "<br>")
     html = f"<p>{html}</p><p><a href='{item['link']}'>Get Pantry Pilot on Google Play</a></p>"
-    res = http(webapp.strip(), {"secret": secret, "title": item["title"], "content": html}, method="POST")
-    print(f"blogger response: {res}")
-    return res
+    # FIX: Apps Script plain text bhejta hai, JSON nahi. Is liye http() use nahi kiya.
+    body = json.dumps({"secret": secret.strip() if secret else "pantry123", "title": item["title"], "content": html}).encode()
+    req = urllib.request.Request(webapp.strip(), data=body, headers={"Content-Type": "application/json", "User-Agent": "Pantry-Pilot-Marketing/1.0"}, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            raw = r.read().decode(errors="ignore")
+            print(f"blogger response: {raw[:300]}")
+            # Apps Script "wrong secret" bhejta hai to error do
+            if "wrong secret" in raw.lower() or "unauthorized" in raw.lower():
+                raise Exception(f"Blogger wrong secret: {raw[:200]}")
+            return {"ok": True, "raw": raw[:500]}
+    except urllib.error.HTTPError as e:
+        raw = e.read().decode(errors="ignore")
+        raise Exception(f"Blogger HTTP {e.code}: {raw[:300]}")
 
-# ===== NEW: TUMBLR =====
+# ===== FIXED: TUMBLR =====
 def post_tumblr(item):
     ck = os.getenv("TUMBLR_CONSUMER_KEY")
     cs = os.getenv("TUMBLR_CONSUMER_SECRET")
-    at = os.getenv("TUMBLR_ACCESS_TOKEN")
-    ats = os.getenv("TUMBLR_ACCESS_TOKEN_SECRET")
+    # FIX: Workflow me OAUTH_TOKEN hai, code me ACCESS_TOKEN tha. Dono support karo.
+    at = os.getenv("TUMBLR_OAUTH_TOKEN") or os.getenv("TUMBLR_ACCESS_TOKEN")
+    ats = os.getenv("TUMBLR_OAUTH_TOKEN_SECRET") or os.getenv("TUMBLR_ACCESS_TOKEN_SECRET")
     blog = os.getenv("TUMBLR_BLOG_IDENTIFIER")  # jaise: pantrypilot.tumblr.com
     if not (ck and cs and at and ats and blog):
         return None
@@ -174,9 +186,26 @@ def post_tumblr(item):
         raw = e.read()
         raise Exception(f"Tumblr HTTP {e.code}: {raw[:500]!r}")
 
+# ===== NEW: WORDPRESS =====
+def post_wordpress(item):
+    site = os.getenv("WORDPRESS_URL")
+    user = os.getenv("WORDPRESS_USERNAME")
+    app_pw = os.getenv("WORDPRESS_APP_PASSWORD")
+    if not (site and user and app_pw):
+        return None
+    site = site.strip().rstrip("/")
+    # WordPress.com free site ke liye wp-json direct nahi chalta, is liye dono try karo
+    # Self-hosted: https://site.com/wp-json/wp/v2/posts
+    url = f"{site}/wp-json/wp/v2/posts"
+    creds = base64.b64encode(f"{user}:{app_pw}".encode()).decode()
+    html = item["long_md"].replace("\n\n", "</p><p>").replace("\n", "<br>")
+    html = f"<p>{html}</p><p><a href='{item['link']}'>Get Pantry Pilot on Google Play</a></p>"
+    payload = {"title": item["title"], "content": html, "status": "publish"}
+    return http(url, payload, {"Authorization": f"Basic {creds}"}, method="POST")
+
 HANDLERS = {"bluesky": post_bluesky, "mastodon": post_mastodon, "telegram": post_telegram,
             "discord": post_discord, "devto": post_devto, "hashnode": post_hashnode,
-            "blogger": post_blogger, "tumblr": post_tumblr}
+            "blogger": post_blogger, "tumblr": post_tumblr, "wordpress": post_wordpress}
 
 def hours_since(iso):
     return (datetime.now(timezone.utc) - datetime.fromisoformat(iso)).total_seconds() / 3600
@@ -195,7 +224,7 @@ def main():
         min_h = CONFIG["publishing"].get("channel_min_hours", {}).get(ch, MIN_HOURS)
         if last and hours_since(last) < min_h:
             print(f"skip {ch}: posted {hours_since(last):.1f}h ago (min {min_h}h)")
-            f.unlink()  # drop stale pending item so the queue does not grow
+            # FIX: Pehle yahan f.unlink() tha jo queue file delete kar deta tha. Ab delete nahi karenge.
             continue
         if DRY:
             print(f"[dry-run] would post to {ch}: {item['short'][:80]}...")
