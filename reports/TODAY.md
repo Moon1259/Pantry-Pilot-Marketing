@@ -1,54 +1,34 @@
-# Manual tasks for this run (2026-12-10T19:14 UTC)
+# Manual tasks for this run (2026-12-11T07:03 UTC)
 
-5 of 8 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
+3 of 3 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
 
-## Nextdoor (low)
-- Open: https://nextdoor.com/
-- Rules: Neighborhood tips - no spam
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=nextdoor&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=sunday-reset`
+## Stack / Anchor Blog (low)
+- Open: https://dev.to/yourhandle
+- Rules: Technical posts about building app
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=stack___anchor_blog&utm_medium=blog&utm_campaign=pp_launch_2026&utm_content=dev-story`
 - Text:
 
 ```
-(no link, share the tip) A 10 minute Sunday pantry reset:
+Why I built Pantry Pilot. I wanted one simple place for the grocery list, the pantry and the expiry dates. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=stack___anchor_blog&utm_medium=blog&utm_campaign=pp_launch_2026&utm_content=dev-story
 ```
 
-## Meetup / Local (low)
-- Open: https://www.meetup.com/
-- Rules: Offer a short pantry talk
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=meetup___local&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=sunday-reset`
+## Pinterest (weekly)
+- Open: https://www.pinterest.com/yourhandle
+- Rules: FALSE
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=pinterest&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=dev-story`
 - Text:
 
 ```
-(no link, share the tip) A 10 minute Sunday pantry reset:
+Why I built Pantry Pilot. I wanted one simple place for the grocery list, the pantry and the expiry dates. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=pinterest&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=dev-story
 ```
 
-## University Groups (low)
-- Open: https://discord.com/
-- Rules: Ask admin before posting
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=university_groups&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=sunday-reset`
+## Blogger (weekly)
+- Open: https://yourblog.blogspot.com
+- Rules: FALSE
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=blogger&utm_medium=blog&utm_campaign=pp_launch_2026&utm_content=dev-story`
 - Text:
 
 ```
-(no link, share the tip) A 10 minute Sunday pantry reset:
-```
-
-## Google AI Overview (low)
-- Open: https://search.google.com/
-- Rules: Track food waste queries
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=google_ai_overview&utm_medium=owned&utm_campaign=pp_launch_2026&utm_content=sunday-reset`
-- Text:
-
-```
-(setup task, no post text needed. Follow the rules above.)
-```
-
-## Email Signup (low)
-- Open: https://github.com/yourusername/pantry-pilot-marketing
-- Rules: Link to Play Store from site
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=email_signup&utm_medium=owned&utm_campaign=pp_launch_2026&utm_content=sunday-reset`
-- Text:
-
-```
-(setup task, no post text needed. Follow the rules above.)
+Why I built Pantry Pilot. I wanted one simple place for the grocery list, the pantry and the expiry dates. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=blogger&utm_medium=blog&utm_campaign=pp_launch_2026&utm_content=dev-story
 ```
 
