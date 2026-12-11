@@ -44,15 +44,21 @@
       "channel": "mastodon",
       "topic": "holiday-leftovers",
       "at": "2026-12-11T18:08:58+00:00"
+    },
+    {
+      "channel": "blogger",
+      "topic": "budget-meal-prep",
+      "at": "2026-12-11T18:49:51+00:00"
     }
   ],
   "last_post": {
     "bluesky": "2026-12-11T18:08:56+00:00",
     "mastodon": "2026-12-11T18:08:58+00:00",
     "devto": "2026-12-10T11:57:49+00:00",
-    "discord": "2026-12-11T12:31:40+00:00"
+    "discord": "2026-12-11T12:31:40+00:00",
+    "blogger": "2026-12-11T18:49:51+00:00"
   },
-  "topic_cursor": 15,
+  "topic_cursor": 16,
   "manual_assigned": {
     "17": "2026-12-09T17:03:47+00:00",
     "18": "2026-12-09T17:03:47+00:00",
