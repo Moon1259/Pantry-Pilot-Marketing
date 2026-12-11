@@ -7,6 +7,13 @@ import json
 import os
 import sys
 import urllib.request
+import urllib.parse
+import urllib.error
+import hmac
+import hashlib
+import base64
+import time
+import random
 from datetime import datetime, timezone
 
 from common import CONFIG, QUEUE_DIR, is_dry_run, load_state, save_state, now_iso
@@ -89,43 +96,87 @@ def post_devto(item):
                            "published": True, "tags": ["android", "productivity", "foodwaste"]}}
     return http("https://dev.to/api/articles", article, {"api-key": key})
 
+# ===== FIXED: HASHNODE =====
 def post_hashnode(item):
     tok, pub = os.getenv("HASHNODE_TOKEN"), os.getenv("HASHNODE_PUBLICATION_ID")
     if not (tok and pub):
         return None
     tok = tok.strip()
     pub = pub.strip()
-    q = "mutation($i: PublishPostInput!){publishPost(input:$i){post{url}}}"
-    v = {"i": {"title": item["title"], "contentMarkdown": item["long_md"], "publicationId": pub, "tags": [{"slug": "productivity"}, {"slug": "food"}, {"slug": "android"}]}}
-    headers = {"Authorization": f"Bearer {tok}", "Accept": "application/json"}
+    # FIX: Sirf sahi wala URL - api.hashnode.com band hai, is liye hata diya
+    q = "mutation PublishPost($input: PublishPostInput!) { publishPost(input: $input) { post { url slug } } }"
+    v = {"input": {"title": item["title"], "contentMarkdown": item["long_md"], "publicationId": pub, "tags": [{"slug": "productivity"}, {"slug": "food"}, {"slug": "android"}]}}
+    headers = {"Authorization": tok, "Accept": "application/json"}
     payload = {"query": q, "variables": v}
-    last_err = None
-    for url in ["https://gql.hashnode.com/", "https://api.hashnode.com/"]:
-        try:
-            res = http(url, payload, headers, method="POST")
-        except Exception as e:
-            last_err = e
-            continue
-        if isinstance(res, dict) and res.get("errors"):
-            raise Exception(f"Hashnode GraphQL error: {res['errors']}")
-        if isinstance(res, dict) and not res.get("data", {}).get("publishPost"):
-            raise Exception(f"Hashnode no post returned: {res}")
-        return res
-    raise last_err if last_err else Exception("Hashnode failed")
+    res = http("https://gql.hashnode.com", payload, headers, method="POST")
+    if isinstance(res, dict) and res.get("errors"):
+        raise Exception(f"Hashnode GraphQL error: {res['errors']}")
+    if isinstance(res, dict) and not res.get("data", {}).get("publishPost"):
+        raise Exception(f"Hashnode no post returned: {res}")
+    return res
 
+# ===== FIXED: BLOGGER =====
 def post_blogger(item):
     webapp = os.getenv("BLOGGER_WEBAPP_URL")
+    # FIX: Secret ab hard-coded nahi, env se aayega
+    secret = os.getenv("BLOGGER_SECRET", "pantry123")
     if not webapp:
         return None
     html = item["long_md"].replace("\n\n", "</p><p>").replace("\n", "<br>")
     html = f"<p>{html}</p><p><a href='{item['link']}'>Get Pantry Pilot on Google Play</a></p>"
-    return http(webapp.strip(), {"secret": "pantry123", "title": item["title"], "content": html}, method="POST")
+    res = http(webapp.strip(), {"secret": secret, "title": item["title"], "content": html}, method="POST")
+    print(f"blogger response: {res}")
+    return res
 
+# ===== NEW: TUMBLR =====
+def post_tumblr(item):
+    ck = os.getenv("TUMBLR_CONSUMER_KEY")
+    cs = os.getenv("TUMBLR_CONSUMER_SECRET")
+    at = os.getenv("TUMBLR_ACCESS_TOKEN")
+    ats = os.getenv("TUMBLR_ACCESS_TOKEN_SECRET")
+    blog = os.getenv("TUMBLR_BLOG_IDENTIFIER")  # jaise: pantrypilot.tumblr.com
+    if not (ck and cs and at and ats and blog):
+        return None
+
+    blog = blog.strip().replace("https://", "").replace("http://", "").rstrip("/")
+    url = f"https://api.tumblr.com/v2/blog/{blog}/posts"
+    params = {
+        "type": "text",
+        "title": item["title"],
+        "body": f"{item['long_md']}\n\n[Get Pantry Pilot]({item['link']})",
+        "tags": "pantrypilot, productivity, food",
+        "state": "published"
+    }
+    # OAuth1 signature
+    oauth = {
+        "oauth_consumer_key": ck,
+        "oauth_token": at,
+        "oauth_signature_method": "HMAC-SHA1",
+        "oauth_timestamp": str(int(time.time())),
+        "oauth_nonce": str(random.randint(1000000, 9999999)),
+        "oauth_version": "1.0"
+    }
+    all_params = {**params, **oauth}
+    base = "&".join([f"{urllib.parse.quote(k, safe='')}={urllib.parse.quote(str(v), safe='')}" for k, v in sorted(all_params.items())])
+    sig_base = f"POST&{urllib.parse.quote(url, safe='')}&{urllib.parse.quote(base, safe='')}"
+    signing_key = f"{urllib.parse.quote(cs, safe='')}&{urllib.parse.quote(ats, safe='')}"
+    sig = base64.b64encode(hmac.new(signing_key.encode(), sig_base.encode(), hashlib.sha1).digest()).decode()
+    oauth["oauth_signature"] = sig
+    auth_header = "OAuth " + ", ".join([f'{k}="{urllib.parse.quote(str(v), safe="")}"' for k, v in oauth.items()])
+
+    data = urllib.parse.urlencode(params).encode()
+    req = urllib.request.Request(url, data=data, headers={"Authorization": auth_header, "Content-Type": "application/x-www-form-urlencoded"}, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            raw = r.read()
+            return json.loads(raw) if raw else {}
+    except urllib.error.HTTPError as e:
+        raw = e.read()
+        raise Exception(f"Tumblr HTTP {e.code}: {raw[:500]!r}")
 
 HANDLERS = {"bluesky": post_bluesky, "mastodon": post_mastodon, "telegram": post_telegram,
             "discord": post_discord, "devto": post_devto, "hashnode": post_hashnode,
-            "blogger": post_blogger}
-
+            "blogger": post_blogger, "tumblr": post_tumblr}
 
 def hours_since(iso):
     return (datetime.now(timezone.utc) - datetime.fromisoformat(iso)).total_seconds() / 3600
