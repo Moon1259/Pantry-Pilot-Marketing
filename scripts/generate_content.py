@@ -1,3 +1,4 @@
+
 """Generate the next post for every channel and write it to content/queue/.
 
 AI budget is free: tries GitHub Models free tier (GITHUB_TOKEN), then falls back
@@ -12,7 +13,6 @@ from common import CONFIG, QUEUE_DIR, load_state, load_topics, save_state, slugi
 
 APP = CONFIG["app"]
 
-
 def template_post(topic, link):
     short = f"{topic['title']}. {topic['tip']} Free on Google Play: {link}"
     tags = " ".join("#" + t for t in topic["tags"][:3])
@@ -25,7 +25,6 @@ def template_post(topic, link):
         f"[Get {APP['short_name']} on Google Play]({link})\n"
     )
     return {"short": short, "hashtags": tags, "long_md": long_md}
-
 
 def ai_post(topic, link):
     token = os.getenv("GITHUB_TOKEN")
@@ -59,7 +58,6 @@ def ai_post(topic, link):
         print(f"[ai] fallback to templates: {e}", file=sys.stderr)
         return None
 
-
 def main():
     state = load_state()
     topics = load_topics()
@@ -74,6 +72,9 @@ def main():
         "discord": ("discord", "social"),
         "devto": ("devto", "blog"),
         "hashnode": ("hashnode", "blog"),
+        "blogger": ("blogger", "blog"),
+        "tumblr": ("tumblr", "social"),
+        "wordpress": ("wordpress", "blog"),
         "site": ("site", "owned"),
         "manual": ("manual", "social"),
     }
@@ -89,7 +90,6 @@ def main():
         out.write_text(json.dumps(item, indent=2), encoding="utf-8")
         print("queued", out.name)
     save_state(state)
-
 
 if __name__ == "__main__":
     main()
