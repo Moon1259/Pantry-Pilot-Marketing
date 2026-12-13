@@ -84,16 +84,31 @@
       "channel": "blogger",
       "topic": "lunchbox-ideas",
       "at": "2026-12-12T19:18:18+00:00"
+    },
+    {
+      "channel": "bluesky",
+      "topic": "lunchbox-ideas",
+      "at": "2026-12-13T05:34:04+00:00"
+    },
+    {
+      "channel": "mastodon",
+      "topic": "lunchbox-ideas",
+      "at": "2026-12-13T05:34:06+00:00"
+    },
+    {
+      "channel": "blogger",
+      "topic": "roommate-fridge",
+      "at": "2026-12-13T05:34:07+00:00"
     }
   ],
   "last_post": {
-    "bluesky": "2026-12-12T19:18:16+00:00",
-    "mastodon": "2026-12-12T19:18:17+00:00",
+    "bluesky": "2026-12-13T05:34:04+00:00",
+    "mastodon": "2026-12-13T05:34:06+00:00",
     "devto": "2026-12-10T11:57:49+00:00",
     "discord": "2026-12-12T19:18:15+00:00",
-    "blogger": "2026-12-12T19:18:18+00:00"
+    "blogger": "2026-12-13T05:34:07+00:00"
   },
-  "topic_cursor": 20,
+  "topic_cursor": 21,
   "manual_assigned": {
     "17": "2026-12-12T19:18:19+00:00",
     "18": "2026-12-12T19:18:19+00:00",
