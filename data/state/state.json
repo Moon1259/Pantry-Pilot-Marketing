@@ -139,16 +139,31 @@
       "channel": "blogger",
       "topic": "smart-shopping-list",
       "at": "2026-12-14T04:55:35+00:00"
+    },
+    {
+      "channel": "bluesky",
+      "topic": "quick-pantry-audit",
+      "at": "2026-12-14T20:26:13+00:00"
+    },
+    {
+      "channel": "mastodon",
+      "topic": "quick-pantry-audit",
+      "at": "2026-12-14T20:26:14+00:00"
+    },
+    {
+      "channel": "blogger",
+      "topic": "expiry-alerts",
+      "at": "2026-12-14T20:26:15+00:00"
     }
   ],
   "last_post": {
-    "bluesky": "2026-12-14T04:55:33+00:00",
-    "mastodon": "2026-12-14T04:55:34+00:00",
+    "bluesky": "2026-12-14T20:26:13+00:00",
+    "mastodon": "2026-12-14T20:26:14+00:00",
     "devto": "2026-12-13T18:51:15+00:00",
     "discord": "2026-12-14T04:55:32+00:00",
-    "blogger": "2026-12-14T04:55:35+00:00"
+    "blogger": "2026-12-14T20:26:15+00:00"
   },
-  "topic_cursor": 24,
+  "topic_cursor": 25,
   "manual_assigned": {
     "17": "2026-12-12T19:18:19+00:00",
     "18": "2026-12-12T19:18:19+00:00",
