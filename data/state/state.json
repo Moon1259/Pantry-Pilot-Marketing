@@ -119,16 +119,36 @@
       "channel": "blogger",
       "topic": "quick-pantry-audit",
       "at": "2026-12-13T18:51:18+00:00"
+    },
+    {
+      "channel": "discord",
+      "topic": "expiry-vs-best-before",
+      "at": "2026-12-14T04:55:32+00:00"
+    },
+    {
+      "channel": "bluesky",
+      "topic": "roommate-fridge",
+      "at": "2026-12-14T04:55:33+00:00"
+    },
+    {
+      "channel": "mastodon",
+      "topic": "roommate-fridge",
+      "at": "2026-12-14T04:55:34+00:00"
+    },
+    {
+      "channel": "blogger",
+      "topic": "smart-shopping-list",
+      "at": "2026-12-14T04:55:35+00:00"
     }
   ],
   "last_post": {
-    "bluesky": "2026-12-13T18:51:16+00:00",
-    "mastodon": "2026-12-13T18:51:17+00:00",
+    "bluesky": "2026-12-14T04:55:33+00:00",
+    "mastodon": "2026-12-14T04:55:34+00:00",
     "devto": "2026-12-13T18:51:15+00:00",
-    "discord": "2026-12-12T19:18:15+00:00",
-    "blogger": "2026-12-13T18:51:18+00:00"
+    "discord": "2026-12-14T04:55:32+00:00",
+    "blogger": "2026-12-14T04:55:35+00:00"
   },
-  "topic_cursor": 22,
+  "topic_cursor": 23,
   "manual_assigned": {
     "17": "2026-12-12T19:18:19+00:00",
     "18": "2026-12-12T19:18:19+00:00",
