@@ -189,16 +189,36 @@
       "channel": "blogger",
       "topic": "first-in-first-out",
       "at": "2026-12-16T00:00:47+00:00"
+    },
+    {
+      "channel": "discord",
+      "topic": "never-forget-milk",
+      "at": "2026-12-16T15:04:39+00:00"
+    },
+    {
+      "channel": "bluesky",
+      "topic": "fridge-scan",
+      "at": "2026-12-16T15:04:41+00:00"
+    },
+    {
+      "channel": "mastodon",
+      "topic": "fridge-scan",
+      "at": "2026-12-16T15:04:42+00:00"
+    },
+    {
+      "channel": "blogger",
+      "topic": "freezer-rescue",
+      "at": "2026-12-16T15:04:43+00:00"
     }
   ],
   "last_post": {
-    "bluesky": "2026-12-16T00:00:44+00:00",
-    "mastodon": "2026-12-16T00:00:45+00:00",
+    "bluesky": "2026-12-16T15:04:41+00:00",
+    "mastodon": "2026-12-16T15:04:42+00:00",
     "devto": "2026-12-13T18:51:15+00:00",
-    "discord": "2026-12-15T11:17:52+00:00",
-    "blogger": "2026-12-16T00:00:47+00:00"
+    "discord": "2026-12-16T15:04:39+00:00",
+    "blogger": "2026-12-16T15:04:43+00:00"
   },
-  "topic_cursor": 28,
+  "topic_cursor": 29,
   "manual_assigned": {
     "17": "2026-12-16T00:00:50+00:00",
     "18": "2026-12-16T00:00:50+00:00",
