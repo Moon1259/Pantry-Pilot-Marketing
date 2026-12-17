@@ -1,24 +1,14 @@
-# Manual tasks for this run (2026-12-17T10:46 UTC)
+# Manual tasks for this run (2026-12-17T18:54 UTC)
 
-2 of 2 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
+1 of 1 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
 
-## Food Blog Outreach (medium)
-- Open: generated
-- Rules: Personalized email - no mass spam
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=food_blog_outreach&utm_medium=outreach&utm_campaign=pp_launch_2026&utm_content=whats-new-130`
+## Quora (low)
+- Open: https://www.quora.com/
+- Rules: Answer food waste / budget questions
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=quora&utm_medium=community&utm_campaign=pp_launch_2026&utm_content=whats-new-130`
 - Text:
 
 ```
-Hi, I'm Umair Labs. I built Pantry Pilot, a free productivity app that tracks pantry expiry dates and grocery lists. Happy to share a free copy or a quick tip for your audience. https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=outreach&utm_medium=outreach&utm_campaign=pp_launch_2026
-```
-
-## Frugal Living Outreach (medium)
-- Open: generated
-- Rules: Offer free app for review
-- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=frugal_living_outreach&utm_medium=outreach&utm_campaign=pp_launch_2026&utm_content=whats-new-130`
-- Text:
-
-```
-Hi, I'm Umair Labs. I built Pantry Pilot, a free productivity app that tracks pantry expiry dates and grocery lists. Happy to share a free copy or a quick tip for your audience. https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=outreach&utm_medium=outreach&utm_campaign=pp_launch_2026
+(no link, share the tip) Pantry Pilot 1.3.0: faster and more stable:
 ```
 
