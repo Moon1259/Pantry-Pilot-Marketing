@@ -234,16 +234,31 @@
       "channel": "discord",
       "topic": "roommate-fridge",
       "at": "2026-12-17T18:54:05+00:00"
+    },
+    {
+      "channel": "bluesky",
+      "topic": "freezer-rescue",
+      "at": "2026-12-18T10:20:13+00:00"
+    },
+    {
+      "channel": "mastodon",
+      "topic": "freezer-rescue",
+      "at": "2026-12-18T10:20:15+00:00"
+    },
+    {
+      "channel": "blogger",
+      "topic": "meal-plan-leftovers",
+      "at": "2026-12-18T10:20:16+00:00"
     }
   ],
   "last_post": {
-    "bluesky": "2026-12-17T10:46:27+00:00",
-    "mastodon": "2026-12-17T10:46:29+00:00",
+    "bluesky": "2026-12-18T10:20:13+00:00",
+    "mastodon": "2026-12-18T10:20:15+00:00",
     "devto": "2026-12-16T22:08:07+00:00",
     "discord": "2026-12-17T18:54:05+00:00",
-    "blogger": "2026-12-17T10:46:31+00:00"
+    "blogger": "2026-12-18T10:20:16+00:00"
   },
-  "topic_cursor": 32,
+  "topic_cursor": 33,
   "manual_assigned": {
     "17": "2026-12-16T00:00:50+00:00",
     "18": "2026-12-16T00:00:50+00:00",

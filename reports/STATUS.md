@@ -1,13 +1,13 @@
-# Status (2026-12-17T18:54:07+00:00)
+# Status (2026-12-18T10:20:19+00:00)
 
 - Destinations in plan: 61 (auto 12, manual 48)
-- Total auto posts: 47
+- Total auto posts: 50
 
 ## Posts by channel
 
-- bluesky: 13
-- mastodon: 13
-- blogger: 11
+- bluesky: 14
+- mastodon: 14
+- blogger: 12
 - discord: 7
 - devto: 3
 
