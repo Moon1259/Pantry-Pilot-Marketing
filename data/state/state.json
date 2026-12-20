@@ -269,16 +269,41 @@
       "channel": "blogger",
       "topic": "dev-story",
       "at": "2026-12-19T09:52:28+00:00"
+    },
+    {
+      "channel": "devto",
+      "topic": "lunchbox-ideas",
+      "at": "2026-12-20T09:55:04+00:00"
+    },
+    {
+      "channel": "discord",
+      "topic": "smart-shopping-list",
+      "at": "2026-12-20T09:55:05+00:00"
+    },
+    {
+      "channel": "bluesky",
+      "topic": "meal-plan-leftovers",
+      "at": "2026-12-20T09:55:06+00:00"
+    },
+    {
+      "channel": "mastodon",
+      "topic": "meal-plan-leftovers",
+      "at": "2026-12-20T09:55:07+00:00"
+    },
+    {
+      "channel": "blogger",
+      "topic": "family-waste",
+      "at": "2026-12-20T09:55:08+00:00"
     }
   ],
   "last_post": {
-    "bluesky": "2026-12-19T09:52:24+00:00",
-    "mastodon": "2026-12-19T09:52:27+00:00",
-    "devto": "2026-12-16T22:08:07+00:00",
-    "discord": "2026-12-19T09:52:23+00:00",
-    "blogger": "2026-12-19T09:52:28+00:00"
+    "bluesky": "2026-12-20T09:55:06+00:00",
+    "mastodon": "2026-12-20T09:55:07+00:00",
+    "devto": "2026-12-20T09:55:04+00:00",
+    "discord": "2026-12-20T09:55:05+00:00",
+    "blogger": "2026-12-20T09:55:08+00:00"
   },
-  "topic_cursor": 36,
+  "topic_cursor": 37,
   "manual_assigned": {
     "17": "2026-12-19T09:52:30+00:00",
     "18": "2026-12-19T09:52:30+00:00",
