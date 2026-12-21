@@ -314,16 +314,31 @@
       "channel": "blogger",
       "topic": "student-groceries",
       "at": "2026-12-21T11:30:52+00:00"
+    },
+    {
+      "channel": "bluesky",
+      "topic": "family-waste",
+      "at": "2026-12-21T21:59:09+00:00"
+    },
+    {
+      "channel": "mastodon",
+      "topic": "family-waste",
+      "at": "2026-12-21T21:59:10+00:00"
+    },
+    {
+      "channel": "blogger",
+      "topic": "sunday-reset",
+      "at": "2026-12-21T21:59:11+00:00"
     }
   ],
   "last_post": {
-    "bluesky": "2026-12-21T11:30:49+00:00",
-    "mastodon": "2026-12-21T11:30:51+00:00",
+    "bluesky": "2026-12-21T21:59:09+00:00",
+    "mastodon": "2026-12-21T21:59:10+00:00",
     "devto": "2026-12-20T09:55:04+00:00",
     "discord": "2026-12-21T11:30:47+00:00",
-    "blogger": "2026-12-21T11:30:52+00:00"
+    "blogger": "2026-12-21T21:59:11+00:00"
   },
-  "topic_cursor": 39,
+  "topic_cursor": 40,
   "manual_assigned": {
     "17": "2026-12-19T09:52:30+00:00",
     "18": "2026-12-19T09:52:30+00:00",
