@@ -1,5 +1,44 @@
-# Manual tasks for this run (2026-12-21T21:59 UTC)
+# Manual tasks for this run (2026-12-22T10:59 UTC)
 
-0 of 0 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
+4 of 4 due manual destinations. Tick them off in 5-10 minutes total. Community spaces: share the tip, not a sales pitch, and follow their rules.
 
-Nothing due right now. All manual destinations are up to date.
+## TikTok (high)
+- Open: https://www.tiktok.com/@yourhandle
+- Rules: Short fridge-scan videos - manual
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=tiktok&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+- Text:
+
+```
+Scan your fridge in seconds. Scan items as you unpack groceries so expiry dates are tracked from day one. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=tiktok&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan
+```
+
+## YouTube Shorts (high)
+- Open: https://www.youtube.com/@yourhandle
+- Rules: Reuse TikTok videos - manual
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=youtube_shorts&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+- Text:
+
+```
+Scan your fridge in seconds. Scan items as you unpack groceries so expiry dates are tracked from day one. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=youtube_shorts&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan
+```
+
+## Threads (medium)
+- Open: https://www.threads.net/@yourhandle
+- Rules: No free posting API - post manually
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=threads&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+- Text:
+
+```
+Scan your fridge in seconds. Scan items as you unpack groceries so expiry dates are tracked from day one. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=threads&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan
+```
+
+## Instagram (medium)
+- Open: https://www.instagram.com/yourhandle
+- Rules: Use tips as Reels captions - manual
+- Tracked link: `https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=instagram&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan`
+- Text:
+
+```
+Scan your fridge in seconds. Scan items as you unpack groceries so expiry dates are tracked from day one. Free on Google Play: https://play.google.com/store/apps/details?id=com.pantrypilotgrocery.app&utm_source=instagram&utm_medium=social&utm_campaign=pp_launch_2026&utm_content=fridge-scan
+```
+
