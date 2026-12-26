@@ -404,16 +404,31 @@
       "channel": "blogger",
       "topic": "never-forget-milk",
       "at": "2026-12-25T11:20:18+00:00"
+    },
+    {
+      "channel": "bluesky",
+      "topic": "holiday-leftovers",
+      "at": "2026-12-26T10:49:16+00:00"
+    },
+    {
+      "channel": "mastodon",
+      "topic": "holiday-leftovers",
+      "at": "2026-12-26T10:49:17+00:00"
+    },
+    {
+      "channel": "blogger",
+      "topic": "budget-meal-prep",
+      "at": "2026-12-26T10:49:18+00:00"
     }
   ],
   "last_post": {
-    "bluesky": "2026-12-25T11:20:14+00:00",
-    "mastodon": "2026-12-25T11:20:16+00:00",
+    "bluesky": "2026-12-26T10:49:16+00:00",
+    "mastodon": "2026-12-26T10:49:17+00:00",
     "devto": "2026-12-20T09:55:04+00:00",
     "discord": "2026-12-25T11:20:12+00:00",
-    "blogger": "2026-12-25T11:20:18+00:00"
+    "blogger": "2026-12-26T10:49:18+00:00"
   },
-  "topic_cursor": 48,
+  "topic_cursor": 49,
   "manual_assigned": {
     "17": "2026-12-25T11:20:22+00:00",
     "18": "2026-12-25T11:20:22+00:00",
