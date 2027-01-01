@@ -534,16 +534,36 @@
       "channel": "blogger",
       "topic": "expiry-alerts",
       "at": "2026-12-31T11:56:25+00:00"
+    },
+    {
+      "channel": "discord",
+      "topic": "sunday-reset",
+      "at": "2027-01-01T12:10:56+00:00"
+    },
+    {
+      "channel": "bluesky",
+      "topic": "smart-shopping-list",
+      "at": "2027-01-01T12:10:59+00:00"
+    },
+    {
+      "channel": "mastodon",
+      "topic": "smart-shopping-list",
+      "at": "2027-01-01T12:11:08+00:00"
+    },
+    {
+      "channel": "blogger",
+      "topic": "fridge-scan",
+      "at": "2027-01-01T12:11:10+00:00"
     }
   ],
   "last_post": {
-    "bluesky": "2026-12-31T11:56:22+00:00",
-    "mastodon": "2026-12-31T11:56:23+00:00",
+    "bluesky": "2027-01-01T12:10:59+00:00",
+    "mastodon": "2027-01-01T12:11:08+00:00",
     "devto": "2026-12-20T09:55:04+00:00",
-    "discord": "2026-12-31T11:56:19+00:00",
-    "blogger": "2026-12-31T11:56:25+00:00"
+    "discord": "2027-01-01T12:10:56+00:00",
+    "blogger": "2027-01-01T12:11:10+00:00"
   },
-  "topic_cursor": 60,
+  "topic_cursor": 61,
   "manual_assigned": {
     "17": "2026-12-31T20:51:00+00:00",
     "18": "2026-12-31T20:51:00+00:00",
