@@ -554,16 +554,31 @@
       "channel": "blogger",
       "topic": "fridge-scan",
       "at": "2027-01-01T12:11:10+00:00"
+    },
+    {
+      "channel": "bluesky",
+      "topic": "expiry-alerts",
+      "at": "2027-01-02T11:05:40+00:00"
+    },
+    {
+      "channel": "mastodon",
+      "topic": "expiry-alerts",
+      "at": "2027-01-02T11:05:42+00:00"
+    },
+    {
+      "channel": "blogger",
+      "topic": "first-in-first-out",
+      "at": "2027-01-02T11:05:43+00:00"
     }
   ],
   "last_post": {
-    "bluesky": "2027-01-01T12:10:59+00:00",
-    "mastodon": "2027-01-01T12:11:08+00:00",
+    "bluesky": "2027-01-02T11:05:40+00:00",
+    "mastodon": "2027-01-02T11:05:42+00:00",
     "devto": "2026-12-20T09:55:04+00:00",
     "discord": "2027-01-01T12:10:56+00:00",
-    "blogger": "2027-01-01T12:11:10+00:00"
+    "blogger": "2027-01-02T11:05:43+00:00"
   },
-  "topic_cursor": 62,
+  "topic_cursor": 63,
   "manual_assigned": {
     "17": "2026-12-31T20:51:00+00:00",
     "18": "2026-12-31T20:51:00+00:00",
